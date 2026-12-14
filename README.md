@@ -25,3 +25,10 @@ Aktuálně produktová prezentace vývojové verze: funkce, postup, plánované 
 
 ## Evidence
 ChatGPT — 13. 12. 2026: vytvořen první statický základ CZ/EN, vycházející z modro-tyrkysové identity Paprsku. Aplikace a její samostatný repozitář se nemění. 
+
+## Produktové rozšíření — ChatGPT, 14. 12. 2026
+- Zachováno statické nasazení, původní ilustrace, bezpečnostní hlavičky, 404 a oddělení od aktualizačního Workeru. Přidán produktový symbol z aplikace; původ a oprávnění k logu před komerčním vydáním ověřit.
+- 7 českých a 7 anglických stránek: úvod, funkce, Trace Studio, kompatibilita, nápověda, vývoj, licence. Přidána mapa webu, canonical, hreflang a navigace mezi odpovídajícími překlady.
+- Obsah je redakční výběr ze stavu zdrojové verze 0.10.17 ze 13. 12. 2026: menu a model editoru, katalog písem a strojů, Trace Studio, náhledy, uživatelská příručka, registr funkcí, právní a testovací evidence. Nejde o automatickou kopii interních dokumentů. 318/318 se vztahuje pouze k doložené bráně 0.10.16; fyzický test pouze k iCube Pro 5 W v 0.10.15. 17 profilů není 17 ověřených strojů. Trace Studio Pre-Alpha. Datum 1.0 je cíl.
+- Žádné prodejní formuláře, instalátory, diagnostické údaje, soukromé dokumenty, nové závislosti nebo přístupové údaje. Veřejné právní texty, skutečné screenshoty, ověřená galerie, ceny a kontakty až po doložení a schválení. Nápověda je stručná redakční verze, ne kompletní kopie příručky.
+- Kontrola před commitem: 14 HTML stránek, jedinečné ID v rámci stránky, všechny lokální odkazy a jazykové protějšky, žádné inline skripty, žádné externí požadavky na aktiva. Nejde o test vykreslení nebo měření živého webu.
