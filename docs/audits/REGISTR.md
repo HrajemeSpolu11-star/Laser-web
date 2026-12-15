@@ -1,0 +1,17 @@
+# Registr webových nálezů
+P0 kritická, P1 vysoká, P2 střední, P3 nízká. S = oprava ve zdroji; O = otevřeno; V = ověřeno v uvedeném rozsahu, nikoli nasazení.
+| ID | Priorita | Nález | Stav |
+|---|---|---|---|
+| WEB-01 | P1 | 0.10.17 jako aktuální zdroj | S |
+| WEB-02 | P1 | chybí novější doložené testy a rozlišení vydání | S |
+| WEB-03 | P1 | historický katalog bez kontextu Registry 2.0 | S |
+| WEB-04 | P2 | zastaralé materiálové centrum a experimentální funkce | S |
+| WEB-05 | P2 | fokus přeskočení, malé navigační cíle a úzký viewport | S |
+| WEB-06 | P2 | obecné názvy tabulek a jazyk chybové stránky | S |
+| WEB-07 | P2 | SVG jako sociální náhled, sitemap bez jazykových vazeb | S |
+| WEB-08 | P2 | nevyjádřené omezení některých zařízení/CSP direktiv | S |
+| WEB-09 | P1 | chybí opakovatelná lokální kontrola a auditní evidence | S |
+| WEB-10 | P1 | právní/hostingové informace a původ loga neověřeny | O |
+| WEB-11 | P2 | živé HTTP, vizuální a asistivní testy chybí | O |
+| WEB-12 | P3 | ruční duplicita HTML šablon | O; kontrola parity, bez frameworku |
+[Protokol](2026-12-15-web-audit.md).

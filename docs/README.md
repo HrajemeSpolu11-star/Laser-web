@@ -1,0 +1,8 @@
+# Dokumentace / Documentation
+- [Aktuální stav](memory/STATUS.md), [pracovní deník](memory/LOG.md)
+- [Česky](cs/README.md) | [English](en/README.md)
+- [Registr auditu](audits/REGISTR.md), [audit 15. 12.](audits/2026-12-15-web-audit.md)
+- [Rozhodnutí ADR](decisions/README.md), [historie](history/PROJECT-HISTORY.md), [změny](CHANGELOG.md)
+- [Evidence obsahu](CONTENT-REGISTER.md), [testování](testing/README.md)
+- [Interní dokumentace](internal/README.md), [právní brána](legal/README.md)
+Documents outside public/ are not served by the asset configuration. Repository visibility is a separate access-control boundary; do not store confidential data here.

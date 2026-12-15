@@ -1,0 +1,2 @@
+# Obsah a lokalizace
+Úvod, funkce, Trace Studio, kompatibilita, nápověda, vývoj, licence existují v CS i EN. Překlad je významově shodný, metadata a jazykový přepínač směřují na protějšek. Historické testy mají verzi a datum; verze zdroje není potvrzená distribuce. Katalogové profily nejsou certifikované stroje. Experimentální funkce neprezentovat jako zaručený výsledek. Nepřidávat soukromé záznamy, ceny, kontakty nebo instalátory bez schválení.

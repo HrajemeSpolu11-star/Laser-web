@@ -1,0 +1,10 @@
+# Technical debt
+| ID | Item | Priority | Exit criterion |
+|---|---|---|---|
+| TD-01 | duplicated static navigation and metadata | P3 | parity checker and reviewed paired edit; evaluate generator only if justified |
+| TD-02 | no actual browser/a11y test evidence | P2 | TEST-001 results across desktop/mobile |
+| TD-03 | unverified hosting headers/log retention | P1 | actual approved deployment review |
+| TD-04 | asset permission and branding | P1 | documented owner approval and rights |
+| TD-05 | no verified public privacy/operator details | P1 | legal review and approved text |
+| TD-06 | social preview uses existing logo, not a dedicated share image | P3 | verified image dimensions/platform appearance |
+| TD-07 | source snapshot updated manually | P2 | explicit editorial review at each authorised release |

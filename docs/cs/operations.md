@@ -1,0 +1,2 @@
+# Provoz a nasazení
+Existující konfigurace uvádí laser-web, workers.dev, preview_urls false, assets ./public a 404-page. Skutečný stav Cloudflare, build triggerů, logů, DNS a cache vyžaduje samostatnou kontrolu. Produkci neměnit bez pokynu. Před deploy zkontrolujte release checklist; po deploy HTTP 200/404, CSP, robots, sitemap a vizuální stav. Rollback se týká pouze webu. Žádný zásah do R2 aktualizací aplikace.

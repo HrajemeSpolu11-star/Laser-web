@@ -21,3 +21,13 @@ nav a[aria-current=page]{color:var(--ink);box-shadow:0 2px var(--accent)}
 @media(max-width:950px){.font-grid,.mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{padding:14px}.metric strong{font-size:28px}.mode-grid{grid-template-columns:1fr}.page-intro h1{max-width:none}th,td{padding:10px;overflow-wrap:anywhere}.footer-links{gap:8px 14px}.hero h1{overflow-wrap:anywhere}}
 @media(max-width:360px){.font-grid{grid-template-columns:1fr}.metric span{font-size:12px}}
+
+/* Accessibility and narrow-screen hardening, 2026-12-15. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+main:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+nav a,.language,.footer-links a{display:inline-flex;align-items:center;min-height:44px;padding-block:6px;max-width:100%;overflow-wrap:anywhere}
+.header-inner>*,.hero>*,.compat>*,.faq>*,.footer-inner>*{min-width:0}
+.feature,.plan,.metric,.notice,.steps li{min-width:0;overflow-wrap:anywhere}
+@media(max-width:650px){nav{gap:4px 16px}.footer-links{gap:2px 14px}.table-wrap table{min-width:420px}.metric strong{overflow-wrap:anywhere}.release .button{max-width:100%;white-space:normal;text-align:center}}
+@media(max-width:360px){.metric-grid{grid-template-columns:1fr}.actions .button{flex-basis:100%}.header-inner{gap:8px}.language{padding-inline:8px}}
+@media(forced-colors:active){a:focus-visible,summary:focus-visible,main:focus-visible,.table-wrap:focus-visible{outline:2px solid Highlight}nav a[aria-current=page]{text-decoration:underline}}

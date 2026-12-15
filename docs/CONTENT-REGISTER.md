@@ -12,3 +12,6 @@ ChatGPT — 14. 12. 2026. Přehled pro správu veřejného webu; žádné intern
 | Licence | schválený obchodní model | schválení cen, podmínek a veřejné distribuce |
 
 Převzít pouze veřejně vhodná fakta; synchronizovat obě jazykové verze. Nezveřejňovat identifikátory testerů, logy, interní audity, soukromý kód, klíče, technické detaily zranitelností ani návrhy smluv s nevyplněnými údaji. Nepoužívat smyšlené screenshoty nebo ukázky výroby. Žádné tvrzení o certifikaci nebo garantované přesnosti. Vývojová verze se nesmí zaměnit s aktuálním veřejným instalátorem.
+
+## Doplnění 15. 12. 2026
+Zdroj aplikace 0.10.24, commit 092bf37610c0272dcc9bbe8233f28406c45fc16e; stav doložen z package.json a docs/memory/STATUS.md. 398/398 pouze historické ověření 0.10.19. Registry 2.0 podle HARDWARE-REGISTRY; 47 materiálových typů podle evidence 0.10.22. Nejde o novou fyzickou zkoušku ani ověření publikace. Původní seznam a historie zachovány. Každou novou změnu provést v obou jazycích a zaznamenat důkaz a rozsah. Viz [audit](audits/2026-12-15-web-audit.md).

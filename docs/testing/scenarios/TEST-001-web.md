@@ -1,0 +1,7 @@
+# TEST-001 — web acceptance
+1. Run static checker; break an internal link and a translation counterpart in a disposable copy, verify non-zero exit; restore.
+2. Open all 14 routes in Chromium and Firefox, desktop and mobile 320/360/390/768/1280 px; no horizontal body overflow, tables scroll locally, text remains readable at 200% zoom.
+3. Keyboard: Tab to skip link, Enter, focus main; traverse all navigation and language links; verify visible focus and meaningful table announcements in a screen reader.
+4. Verify route pairs, title, canonical, hreflang, sitemap and 404 links; no scripts, external assets or console violations.
+5. On authorised deployment only: inspect actual HTTP status 200 for routes, 404 for nonexistent path, content type, CSP, cache and referrer headers, check robots/sitemap and HTTPS. Check Cloudflare preview/production configuration separately.
+6. Verify all product claims, copyright/asset rights, legal release gate and no installer link. Stop on mismatch. Record failures before approving deployment.

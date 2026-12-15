@@ -1,0 +1,5 @@
+# Security — Paprsek website
+Scope: static HTML, CSS, local images and Cloudflare asset configuration. No application updater, controller interface, licence generation, payments or user accounts here.
+Report suspected security problems privately to the project owner through an approved channel; no public disclosure of exploitable details, secrets or customer data. A dedicated verified public contact is pending; do not invent one. Do not test production destructively.
+Default policy: no scripts, forms, frames, external assets or connection APIs; restrict write permissions; review changes before deployment. Cloudflare account protection, operational logs, domains and actual response headers require separate verification.
+See [threat model](docs/internal/security/THREAT-MODEL.md), [incident response](docs/internal/security/INCIDENT-RESPONSE.md) and [release checklist](docs/internal/release-management/RELEASE-CHECKLIST.md).

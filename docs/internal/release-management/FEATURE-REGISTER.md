@@ -1,0 +1,12 @@
+# Feature register
+| ID | Feature | Acceptance |
+|---|---|---|
+| WREQ-01 | 7 CS/EN route pairs | reciprocal language link and canonical, no broken links |
+| WREQ-02 | Product information | dated evidence, no claims beyond test scope |
+| WREQ-03 | Responsive UI | keyboard and narrow-screen test |
+| WREQ-04 | Static security | no scripts/forms/external resources, production headers verified |
+| WREQ-05 | Error and indexing | HTTP 404, noindex, sitemap and robots |
+| WREQ-06 | Commerce | NOT enabled; legal and owner approval required |
+| WREQ-07 | Maintenance | local checker, change log, isolated review |
+| WREQ-08 | Asset provenance | review permission before commercial use |
+Source work is not proof of acceptance. See test results and release gate.

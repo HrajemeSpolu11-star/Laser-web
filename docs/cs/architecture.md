@@ -1,0 +1,2 @@
+# Architektura
+Web je statický: 14 HTML stránek, sdílený CSS, lokální obrázky a vlastní 404. Cloudflare Worker laser-web obsluhuje pouze public/ podle wrangler.jsonc. Bez JavaScriptu, databáze, formulářů a npm závislostí. Kořenové dokumenty a skripty se nenasazují. Oddělit repozitář a aktualizační Worker laser, nikdy nezpřístupňovat klíče a interní data. Odkazy jsou kořenové, každá jazyková cesta má odpovídající index.html. Hlavičky v _headers musí být ověřeny na skutečné HTTP odpovědi.
