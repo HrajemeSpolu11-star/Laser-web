@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 HOST = "https://laser-web.hernipuls.workers.dev"
-SECTIONS = ("", "features/", "trace-studio/", "compatibility/", "guide/", "development/", "licences/")
+SECTIONS = ("", "features/", "trace-studio/", "compatibility/", "guide/", "development/", "licences/", "tools/", "catalog/", "hardware/", "materials/", "lab/", "relief-studio/", "projects/", "academy/", "roadmap/", "community/", "account/", "legal/", "search/")
 ROUTES = {"/" + lang + part for lang in ("", "en/") for part in SECTIONS}
 errors = []
 
@@ -46,7 +46,8 @@ for route, page in pages.items():
     ids = [a["id"] for _, a in tags if "id" in a]
     require(len(ids) == len(set(ids)), f"{route}: duplicate ids")
     require(sum(t == "h1" for t, _ in tags) == 1, f"{route}: expected one h1")
-    require(not any(t in {"script", "iframe", "form", "object", "embed", "base"} or any(k == "style" or k.startswith("on") for k in a) for t, a in tags), f"{route}: prohibited markup")
+    require(not any(t in {"iframe", "form", "object", "embed", "base"} or any(k == "style" or k.startswith("on") for k in a) for t, a in tags), f"{route}: prohibited markup")
+    require(all(a.get("type") == "module" and a.get("src") == "/assets/portal.js" for t, a in tags if t == "script"), f"{route}: unexpected script")
     require(all("alt" in a for t, a in tags if t == "img"), f"{route}: missing image alt")
     require(sum(t == "caption" for t, _ in tags) == sum(t == "table" for t, _ in tags), f"{route}: missing table caption")
     for tag, attrs in tags:
@@ -97,7 +98,7 @@ config = json.loads((ROOT / "wrangler.jsonc").read_text(encoding="utf-8"))
 require(config.get("name") == "laser-web" and config.get("assets", {}).get("directory") == "./public", "deployment scope")
 require(config.get("assets", {}).get("not_found_handling") == "404-page", "404 config")
 headers = (PUBLIC / "_headers").read_text(encoding="utf-8")
-for value in ("default-src 'none'", "script-src 'none'", "frame-ancestors 'none'", "form-action 'none'", "X-Content-Type-Options: nosniff"):
+for value in ("default-src 'none'", "script-src 'self'", "connect-src 'none'", "frame-ancestors 'none'", "form-action 'none'", "X-Content-Type-Options: nosniff"):
     require(value in headers, f"header policy: {value}")
 require("Sitemap: " + HOST + "/sitemap.xml" in (PUBLIC / "robots.txt").read_text(encoding="utf-8"), "robots sitemap")
 for doc in (ROOT / "docs/cs").glob("*.md"):
