@@ -3,3 +3,5 @@ This is an inventory, not legal advice or approved terms. Website is an informat
 Do not enable payments, tracking, customer forms, downloads or publish unapproved legal drafts. No fictional operator data or claim of certification. Source-only statement about cookies does not certify provider configuration. Maintain separate desktop legal documents in laser.
 
 Portal changes: locally generated downloads (SVG/PNG/JSON) are educational outputs, not desktop installer distribution or sales. No upload, registration, payments or submission. Theme preference stored locally. Operator and privacy review remain open.
+
+External image opt-in discloses provider contact and no referrer; provider may receive IP. Material asset licenses are recorded separately. No commercial terms or account activation.

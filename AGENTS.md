@@ -8,3 +8,5 @@ Read [current status](docs/memory/STATUS.md) first, then the relevant document. 
 - Never edit the separate laser repository for a website-only task.
 
 Portal policy: permit only checked same-origin ES modules, no arbitrary scripts, external resources, network APIs or device APIs. Local blob previews/downloads only. Run python3 scripts/check_site.py and node --test scripts/tool-core.test.mjs before release. Browser, CSP and production verification remain separate gates.
+
+Current design: compact shared header, grouped sidebar, mobile toggle, content-specific detail/settings panels. Do not reintroduce oversized generic illustrations or repeated link walls. Preserve route parity and no-JS navigation. Material images must be individually sourced and labelled; external CC0 previews are explicit opt-in only.

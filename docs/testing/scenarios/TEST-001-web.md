@@ -7,3 +7,5 @@
 6. Verify all product claims, copyright/asset rights, legal release gate and no installer link. Stop on mismatch. Record failures before approving deployment.
 
 Portal regression: 40 routes + 404; mobile and desktop; light/dark theme persistence; keyboard; SVG/PNG downloads; invalid inputs; 17 machines, 47 materials, QR scan; no external requests or device access. Browser run pending.
+
+Redesign scenarios: navigation open/close via hamburger and Escape, no-JS navigation, 40 active route states, sidebar on large screens, compact mobile intro, atlas six groups and 47 entries, source link and opt-in/error, preview geometry and project export, Lab/Relief panel and calculations. Browser execution not inferred from source inspection.

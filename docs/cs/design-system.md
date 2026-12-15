@@ -3,3 +3,6 @@ Zachovat tmavé modré pozadí, tyrkysové akcenty, systémové písmo, tokeny C
 
 ## Portál
 Doplněno portal.css: tmavá/světlá paleta, responzivní karty, ovládací prvky, viditelný focus, lokální ilustrace. Skutečné screenshoty a fotografie dosud nedodány.
+
+## Revize rozhraní
+Světlý neutrální základ, zelený akcent, tmavý režim podle uložené volby. Na desktopu horní lišta + navigace 238 px + obsah, u katalogů a nástrojů pravý panel 235–290 px. Pod 900 px se navigace sbalí do hamburgeru, detail a parametry do jednoho sloupce. Pod 520 px jsou karty atlasu ve dvou sloupcích, pod 350 px v jednom. Žádné generické úvodní obrázky na podstránkách. Domovská stránka používá editorial a asymetrické karty; skutečné produktové fotografie stále chybí.

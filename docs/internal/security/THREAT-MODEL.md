@@ -11,3 +11,5 @@ Assets: integrity of marketing claims, source repository, hosting account, publi
 No user data collection in site code. Never infer absence of hosting logs from the static source. Access controls and runtime verification remain open.
 
 Portal adds untrusted local text/image input, same-origin modules, blob preview/download, local theme preference. Limits: 200 kB text, 8 MB image, 20 MP decoded image check, 512 px output, 17 ASCII QR characters. Browser image decoding can allocate before dimension checks; keep bounded file size. Do not mount imported SVG or grant network/device access.
+
+External image exception: after opt-in, only ambientCG and Wikimedia image hosts may be contacted. No referrer, no external scripts, no file transmission; providers receive network metadata. Links are user-initiated. No server proxy.

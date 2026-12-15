@@ -185,9 +185,14 @@ export const materialMedia={
   "beech": {
     "group": "wood",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_Beukenhout.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Fagus_sylvatica_Beukenhout.jpg/640px-Fagus_sylvatica_Beukenhout.jpg",
+    "checked": false,
+    "provider": "Wikimedia Commons",
+    "author": "Rasbak",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "European beech wood photograph; finish not established"
   },
   "veneer": {
     "group": "wood",
@@ -284,9 +289,14 @@ export const materialMedia={
   "spruce": {
     "group": "wood",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Wood_picea_abies.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wood_picea_abies.jpg/250px-Wood_picea_abies.jpg",
+    "checked": true,
+    "provider": "Wikimedia Commons",
+    "author": "Achim Raschka",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Norway spruce wood scan; finish not established"
   },
   "fiberboard": {
     "group": "wood",

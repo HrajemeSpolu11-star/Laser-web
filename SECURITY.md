@@ -5,3 +5,5 @@ Default policy: no scripts, forms, frames, external assets or connection APIs; r
 See [threat model](docs/internal/security/THREAT-MODEL.md), [incident response](docs/internal/security/INCIDENT-RESPONSE.md) and [release checklist](docs/internal/release-management/RELEASE-CHECKLIST.md).
 
 Portal exception: script-src 'self', img-src 'self' blob:; connect-src 'none', form-action 'none', no device APIs. Local input bounds and textContent/DOM construction; untrusted SVG is parsed, never inserted into page. No telemetry or data transfer by tool code. File decode and browser testing still require verification.
+
+Design update: atlas images require explicit user opt-in. Only acg-media.struffelproductions.com and upload.wikimedia.org are added to img-src; referrer suppressed. connect-src remains none. Source links noopener noreferrer. No upload, external scripts or device access. Missing previews degrade to text.

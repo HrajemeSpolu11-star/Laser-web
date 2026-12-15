@@ -12,3 +12,5 @@
 Source work is not proof of acceptance. See test results and release gate.
 
 Portal availability: calculators, lexical G-code/GRBL/SVG inspection, catalogue filter/compare, material filter, SVG geometry/QR/calibration, grayscale/threshold/dither, pixel-run SVG, digital relief mask, search and local feedback report. Partial: geometric inspection, project library, academy, diagnostics, independent Lab. Not open: accounts, commerce, public sharing, real images, measured board revisions, exact desktop algorithm port.
+
+Redesign: grouped navigation, mobile hamburger with Escape closure, compact intros, editorial home, atlas search/group/status filters, detail panel, source map, optional external preview, project preview and settings panels, machine comparison panel, Lab/Relief settings panel. Remaining: full locally stored photography, full 3D product renders, detailed device evidence and real browser verification.

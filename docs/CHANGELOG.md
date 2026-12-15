@@ -11,3 +11,6 @@ Initial static product presentation.
 
 ## 2026-12-15 — portal expansion
 13 new paired routes, 60 new SVG illustrations (13 technical + 47 illustrative swatches), catalogue snapshot, light/dark mode, local tools and documentation. No commercial activation. Desktop project unchanged.
+
+## 2026-12-15 — responsive redesign
+Replaced oversized decorative header images and repeated link walls with a grouped sidebar and compact mobile header. Introduced light/dark editorial palette, bento home, atlas filters and details, project previews from actual generator geometry, compare/settings side panels. Material source coverage partial; external preview opt-in only.

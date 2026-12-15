@@ -17,3 +17,5 @@ P0 kritická, P1 vysoká, P2 střední, P3 nízká. S = oprava ve zdroji; O = ot
 [Protokol](2026-12-15-web-audit.md).
 
 Portal expansion: WEB-13 local computation with bounded input and same-origin CSP; WEB-14 catalogue provenance; WEB-15 browser/HTTP and full geometry checks outstanding; WEB-16 commercial/public account gates retained.
+
+WEB-17: oversized headers and repeated navigation addressed by responsive shell. WEB-18: material images no longer generic fake swatches; partial source mapping and explicit external preview opt-in. WEB-19: full local asset collection and visual regression remain open.

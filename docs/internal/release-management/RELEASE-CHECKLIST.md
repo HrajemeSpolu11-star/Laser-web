@@ -9,3 +9,5 @@
 Commercial release additionally requires approved legal/customer support information. No new workflows, cron or automatic deployments are added by this checklist.
 
 Portal: verify all 40 routes, CSP, module MIME types, actual mobile/keyboard/light mode, local file import/export, decode bounds, QR scan and no network transmissions. Before selling satisfy legal gate. Never claim these tests completed without evidence.
+
+Redesign checks: all 40 routes use exactly one grouped sidebar; 320/375/768/1024/1440 viewport checks, menu keyboard and Escape, current link, no-JS access, theme, search/group filters, detail opening, image opt-in/failure, project previews and download, Lab/Relief settings, no external traffic unless opt-in. Confirm real deployment and CSP.

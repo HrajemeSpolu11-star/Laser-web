@@ -11,3 +11,6 @@
 - Academy: six introductory topics and checklist. Local JSON feedback, no submission. Indexed topic/catalogue search, not full-text search.
 ## Outstanding
 Actual photos/screenshots, board revisions, complete parser/geometry, joints, algorithm parity, public gallery, accounts and commerce need additional work or evidence. See docs/testing. No production certification.
+
+## Revision 2: navigation and imagery
+All 40 pages share grouped navigation. Atlas provides six categories, status filter, result count and details. Optional checkbox loads external previews without referrer; image provider may receive IP address. Details include source/license. Missing previews degrade to text. Project cards show actual generator defaults, not product photos. Lab, Relief and machine comparison have contextual panels. Computational core unchanged.

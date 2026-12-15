@@ -2,3 +2,5 @@
 P1: verify candidate in browsers and mobile, and production headers after approved deployment. P1: legal and ownership evidence, actual distribution state. P2: content updates based on documented application versions, verified screenshots and gallery after approval. P3: consider simple template sharing if manual duplication causes errors. Commerce, analytics, backend or public downloads only after separate approval.
 
 Portal expanded; see portal.md for exact scope, limitations and remaining requirements.
+
+Remaining: locally stored photos for all 47 materials, actual product photos, detailed technical illustration and complete visual tests. Generic line-art is not a substitute.

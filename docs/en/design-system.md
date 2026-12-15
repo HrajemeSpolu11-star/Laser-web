@@ -3,3 +3,6 @@ Retain dark blue background, cyan accents, system fonts, CSS tokens and common c
 
 ## Portal
 portal.css adds dark/light palettes, responsive cards, controls, focus styling and local illustrations. Real screenshots and photos not supplied.
+
+## Interface revision
+Light neutral base, green accent, dark mode by saved preference. Desktop uses top bar, 238px navigation and content, with 235–290px contextual settings/details on tools and catalogues. Below 900px navigation collapses into hamburger and panels stack. Below 520px atlas uses two columns, below 350px one. No generic introductory images on subpages. Editorial home uses asymmetric cards; actual product photography remains outstanding.

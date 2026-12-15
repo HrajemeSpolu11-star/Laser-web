@@ -11,3 +11,6 @@
 - Akademie: šest základních témat a kontrolní seznam. Lokální zpráva JSON pro podporu; nic se neodesílá. Vyhledávání indexu témat a katalogu, nikoli plnotextové prohledávání.
 ## Zbývající podmínky
 Skutečné fotografie, snímky desktopu, revize desek, úplný parser a geometrie, spoje, shoda algoritmů, veřejná galerie, účty a prodej vyžadují další implementaci nebo podklady. Testy viz docs/testing. Nejde o schválení výroby.
+
+## Revize 2: orientace a vizualizace
+Všech 40 stran sdílí strom navigace. Atlas má šest kategorií, stavové filtry, počet výsledků a detail. Volitelný přepínač načítá externí náhledy bez referreru; poskytovatel může získat IP adresu. Zdroj/licence v detailu. Nedostupné obrázky mají textovou náhradu. Projekty ukazují výstupy generátoru pro výchozí parametry, ne fotografii výrobku. Lab, Relief a porovnání strojů mají kontextové panely. Funkce výpočtů nezměněny.

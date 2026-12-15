@@ -18,3 +18,6 @@ Zdroj aplikace 0.10.24, commit 092bf37610c0272dcc9bbe8233f28406c45fc16e; stav do
 
 ## Portal snapshot
 Catalogue source: laser 092bf37610c0272dcc9bbe8233f28406c45fc16e, packages/core/src/machines/catalog.ts (17 grouped entries), apps/web/src/ui/material-atlas.ts (47 entries), docs/internal/hardware/BOARD-REVISION-REGISTER.md and FIRMWARE-CAPABILITY-MATRIX.md. Data catalogue only; no measured board revision or material recipe inferred. Relief masks and Lab are independent educational algorithms, not desktop parity.
+
+## Material media evidence
+Separate `public/assets/material-media.js` records every material ID, group, risk status and source availability. Source references are not proof of material chemistry, coating, finish, compatibility or burn results. See asset register. Unverified pictures are not substituted by schematic textures.

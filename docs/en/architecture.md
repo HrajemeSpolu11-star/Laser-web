@@ -3,3 +3,5 @@ The site is static: 14 HTML pages, shared CSS, local images and a custom 404. Th
 
 ## Local portal
 40 routes, four ES modules, same-origin script/local blob CSP, no server API. See portal.md. Earlier script-free state is historical.
+
+Revision: shared static shell in each HTML, accessible without JS and collapsed on mobile with script. Fifth ES module material-media.js records provenance. CSP permits opt-in images only from ambientCG and Wikimedia. Inputs and computations remain local.
