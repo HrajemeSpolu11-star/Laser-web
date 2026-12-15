@@ -3,6 +3,8 @@ Existující konfigurace uvádí laser-web, workers.dev, preview_urls false, ass
 
 Stávající konfigurace nasazení zůstává. Ověřte skutečné HTTP hlavičky, MIME a načítání modulů po publikaci.
 
-Při ověření produkce zkontrolujte CSP a při výslovném opt-in dostupnost náhledů. Bez opt-in nesmí odcházet obrázkové požadavky třetí straně. Při výpadku zdroje zobrazit text.
+Historie: dřívější externí opt-in byl odstraněn.
 
 Ověřte v produkci lokální cesty /assets/material-photos/*.webp a absenci externího načítání. 16 karet zatím nemá doložený obrázek.
+
+Aktuální obrázky: lokální WebP, 32 souborů / 36 karet. Ověřit modulové MIME a verze v produkci, žádné automatické externí náhledy.

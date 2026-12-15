@@ -6,3 +6,5 @@ Portál byl rozšířen; přesný rozsah, omezení a zbývající požadavky viz
 Zbývá doplnit lokálně uložené fotografie všech 47 materiálů, skutečné produktové fotografie, kvalitní technické ilustrace a úplné vizuální testy. Čárové pseudoobrázky nejsou náhradou.
 
 Zbývá doplnit vhodné obrázky pro 16 položek atlasu a skutečné fotografie výpalků. 27 zdrojových snímků/textur je již lokálně uloženo.
+
+Zbývá 11 materiálových snímků, skutečné fotografie výpalků, produktové screenshoty, hardware a plný parser; další priorita reálná měření rychlosti s omezením sítě, Firefox/Safari a přístupnost.

@@ -4,3 +4,5 @@ Home, features, Trace Studio, compatibility, help, development and licences exis
 13 new sections have paired CZ/EN pages; index and controls are bilingual. Technical inspection identifiers are unchanged.
 
 New UI is paired CZ/EN, material IDs unchanged. Source title/author/license must not be distorted in translation. Photos and reference textures are not burn results.
+
+Revision 3: material provenance, concise labels and precise wood species from the source image description. Search deep links preserve language.

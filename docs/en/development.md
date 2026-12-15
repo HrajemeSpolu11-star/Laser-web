@@ -4,3 +4,5 @@ Read STATUS, make changes on a separate branch and update both language pages. R
 Portal: use node --test scripts/tool-core.test.mjs alongside python3 scripts/check_site.py. Verify in a real browser according to scenarios.
 
 When changing navigation preserve paired tree, one current link and no-JS access. New image sources require material-media.js and register updates; verify rights and actual content.
+
+Use `npm test` and `npm run check` without installing dependencies. Regenerate static previews when generator geometry changes; test boundary conditions. Validate keyboard and actual rendering for filters and navigation.

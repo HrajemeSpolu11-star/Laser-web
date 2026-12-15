@@ -4,3 +4,5 @@ Zkontrolujte STATUS, proveďte změnu v samostatné větvi a aktualizujte obě j
 Portál: vedle python3 scripts/check_site.py používejte node --test scripts/tool-core.test.mjs. Ověřte v reálném prohlížeči podle scénářů.
 
 Při změně navigace zachovejte stejný strom CZ/EN, jedinou aktivní položku a dostupnost bez JS. Nový zdroj obrázku přidejte do material-media.js a registru; ověřte práva a skutečný obsah.
+
+Nové vstupní příkazy `npm test` a `npm run check` bez instalace balíčků. Při změnách generátorů aktualizovat statický náhled z výpočetního jádra, testovat mezní hodnoty. U dynamických filtrů a menu ověřit klávesnici i reálné vykreslení.

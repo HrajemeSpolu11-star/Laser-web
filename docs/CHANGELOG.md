@@ -17,3 +17,6 @@ Replaced oversized decorative header images and repeated link walls with a group
 
 ## 2026-12-15 — local material photos and textures
 Added 27 independently sourced WebP files, mapped to 31 atlas entries including four explicit category examples. Automatic image display, removed external-preview checkbox, local-only CSP, attribution and conversion notices, and updated privacy text. 16 entries remain without an evidenced image.
+
+## 2026-12-15 — ergonomics and runtime audit
+Compact atlas (measured mobile first-card height 470→282 px in pre-release browser comparison before additional image changes), drawer navigation and Escape/focus, theme icon, lazy workspace code, frame-coalesced filters/image previews, direct search links, grouped tools, stale file/export fixes, QR/numeric/raster validation and closed stand outlines. Five additional material images plus six corrected image files; 32 files / 36 mapped cards. No desktop or deployment configuration changes.

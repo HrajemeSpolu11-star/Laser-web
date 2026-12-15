@@ -44,3 +44,6 @@ Opravný kandidát aktualizuje zdrojovou informaci na 0.10.24 a zachovává hist
 
 ## Local atlas imagery — 2026-12-15
 27 WebP files now stored directly in Git and served as static assets; 31 of 47 material cards display images automatically, including four labelled category examples. 16 still lack an evidenced image. Source and licence register: docs/internal/assets/MATERIAL-IMAGE-MAP.md. No third-party image requests.
+
+## Audit ergonomie a výkonu — 15. 12. 2026
+40 dvojjazyčných cest + 404, 32 lokálních WebP / 36 z 47 karet, 11 bez doloženého snímku. Samostatný 2,6 kB shell, pracovní moduly pouze na stránkách nástrojů; kompaktní atlas, vysouvací menu, přepínač skupin nástrojů, vyhledávání s přímými odkazy. Předchozí odstavce jsou historie. Viz [audit](docs/audits/2026-12-15-ux-performance.md) a [testy](docs/testing/results/2026-12-15-ux-performance.md). Bez instalace závislostí: `npm test` a `npm run check` (Node/Python).

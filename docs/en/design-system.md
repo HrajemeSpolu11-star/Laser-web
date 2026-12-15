@@ -8,3 +8,5 @@ portal.css adds dark/light palettes, responsive cards, controls, focus styling a
 Light neutral base, green accent, dark mode by saved preference. Desktop uses top bar, 238px navigation and content, with 235–290px contextual settings/details on tools and catalogues. Below 900px navigation collapses into hamburger and panels stack. Below 520px atlas uses two columns, below 350px one. No generic introductory images on subpages. Editorial home uses asymmetric cards; actual product photography remains outstanding.
 
 Local reference photographs/textures: atlas automatically loads same-origin WebP. Cards crop the preview; details retain aspect ratio. Missing images stay explicitly marked. Source, author, licence and WebP conversion are displayed.
+
+Revision 3: mobile overlay drawer with backdrop, compact header/intros, photo-first card with short status and attribution; longer copy in detail. Advanced filters disclose on demand, two columns from 351 px. Tool groups have switchable panels. 360/1440 px layout tests recorded separately.

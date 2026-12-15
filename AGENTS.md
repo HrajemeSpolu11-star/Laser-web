@@ -9,6 +9,8 @@ Read [current status](docs/memory/STATUS.md) first, then the relevant document. 
 
 Portal policy: permit only checked same-origin ES modules, no arbitrary scripts, external resources, network APIs or device APIs. Local blob previews/downloads only. Run python3 scripts/check_site.py and node --test scripts/tool-core.test.mjs before release. Browser, CSP and production verification remain separate gates.
 
-Current design: compact shared header, grouped sidebar, mobile toggle, content-specific detail/settings panels. Do not reintroduce oversized generic illustrations or repeated link walls. Preserve route parity and no-JS navigation. Material images must be individually sourced and labelled; external CC0 previews are explicit opt-in only.
+Current design: compact shared header, grouped sidebar, mobile toggle, content-specific detail/settings panels. Do not reintroduce oversized generic illustrations or repeated link walls. Preserve route parity and no-JS navigation. Material images must be individually sourced, labelled and served locally.
 
 Current material media policy: local WebP files only; historical external preview opt-in is superseded. Source/author/licence and transformation recorded, missing images stay explicit. Do not re-enable external image hosts without owner approval.
+
+Current shell: versioned shell.js + lazy workspace import; preserve CSP, compact mobile layout, keyboard focus, query links and real browser evidence. Earlier external-image exception is obsolete. Do not trigger GitHub Actions. Test pure core and actual browser separately.

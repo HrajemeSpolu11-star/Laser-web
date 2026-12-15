@@ -13,3 +13,5 @@ Portal: verify all 40 routes, CSP, module MIME types, actual mobile/keyboard/lig
 Redesign checks: all 40 routes use exactly one grouped sidebar; 320/375/768/1024/1440 viewport checks, menu keyboard and Escape, current link, no-JS access, theme, search/group filters, detail opening, image opt-in/failure, project previews and download, Lab/Relief settings, no external traffic unless opt-in. Confirm real deployment and CSP.
 
 Current atlas acceptance: every image path resolves to a local WebP, source and licence recorded, author and conversion notice where applicable, no external preview toggle or external CSP host, missing cards show text; validate real production separately.
+
+Revision 3 checks: versioned shell.js entry, lazy workspace import, no duplicate theme, menu Escape/focus, atlas search/reset/detail, local image mapping, tools panel selection, direct result links, stale invalid file state, QR and stand geometry. Record actual production deployment separately.

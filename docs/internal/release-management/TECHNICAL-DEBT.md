@@ -14,3 +14,5 @@ Portal debt: real browser/live checks, desktop tracing parity, full G-code modal
 Material photo debt: download and verify all missing matching asset bytes, resize to WebP/AVIF, establish source/license and composition limitations, remove external image allowance once local assets are complete. No fabricated product photos. Full visual regression across real device sizes still required.
 
 Local atlas image debt reduced to 16 of 47 entries without suitable imagery. Actual production sample evidence remains outstanding. Do not substitute generic pictures for distinct plastics, treatments or tanning methods.
+
+Latest audit reduced image debt to 11 cards. Browser rendering and interaction evidence now exists for selected layouts and all 10 workspace handlers in both languages under a test harness; Firefox/Safari, screen readers, real device/slow network, full route visual regression, production HTTP/header audit and full asset image verification remain open.

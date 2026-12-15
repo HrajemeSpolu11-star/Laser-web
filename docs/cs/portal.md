@@ -16,3 +16,5 @@ Skutečné fotografie, snímky desktopu, revize desek, úplný parser a geometri
 Všech 40 stran sdílí strom navigace. Atlas má šest kategorií, stavové filtry, počet výsledků a detail. Volitelný přepínač načítá externí náhledy bez referreru; poskytovatel může získat IP adresu. Zdroj/licence v detailu. Nedostupné obrázky mají textovou náhradu. Projekty ukazují výstupy generátoru pro výchozí parametry, ne fotografii výrobku. Lab, Relief a porovnání strojů mají kontextové panely. Funkce výpočtů nezměněny.
 
 Lokální obrazová knihovna: 27 WebP souborů, 31 ze 47 materiálových karet (čtyři označené příklady obecných kategorií). Obrázky se načítají automaticky; dřívější externí přepínač byl odstraněn.
+
+Revize 3: atlas řadí podle názvu, má reset filtrů a filtr s obrázkem; vyhledávání otevírá konkrétní záznam. 32 lokálních obrázků / 36 z 47 karet. Nástroje mají tři přepínatelné skupiny. Lab slučuje překreslování do snímku, při změně vstupu ruší starý export. Generátor stojánku používá dva uzavřené obrysy místo překrývajících se drah; stále pouze náčrt k ověření.

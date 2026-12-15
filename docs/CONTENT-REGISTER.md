@@ -23,3 +23,5 @@ Catalogue source: laser 092bf37610c0272dcc9bbe8233f28406c45fc16e, packages/core/
 Separate `public/assets/material-media.js` records every material ID, group, risk status and source availability. Source references are not proof of material chemistry, coating, finish, compatibility or burn results. See asset register. Unverified pictures are not substituted by schematic textures.
 
 Material references are now served locally: 27 files, 31 of 47 cards, four explicitly identified broad-category examples. Current source evidence is material-media.js and MATERIAL-IMAGE-MAP.md. Reference images do not certify chemical or laser properties.
+
+Current media coverage: 32 WebP files, 36 of 47 cards, 11 pending. Replaced inaccurate denim and five wood sphere/veneer samples with source photographs. Wood montage numbered crop provenance and attribution in MATERIAL-IMAGE-MAP.md. All images are reference examples, not evidence of coating, chemistry or burns.

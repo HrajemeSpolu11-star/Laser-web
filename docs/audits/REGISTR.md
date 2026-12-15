@@ -21,3 +21,5 @@ Portal expansion: WEB-13 local computation with bounded input and same-origin CS
 WEB-17: oversized headers and repeated navigation addressed by responsive shell. WEB-18: material images no longer generic fake swatches; partial source mapping and explicit external preview opt-in. WEB-19: full local asset collection and visual regression remain open.
 
 WEB-18 local asset follow-up: 27 actual WebP files, 31 covered cards, automatic display, local CSP restored. 16 outstanding; no claim of complete atlas photography.
+
+WEB-20: mobile atlas density and filter performance improved; WEB-21: drawer and navigation focus; WEB-22: lazy shell and workspace loading; WEB-23: invalid input/stale result/stand geometry; WEB-24: direct search and tool grouping; WEB-25: material image provenance corrected and five gaps filled; WEB-26: cross-browser, full visual/HTTP and physical evidence still pending.

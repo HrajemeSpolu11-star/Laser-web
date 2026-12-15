@@ -6,3 +6,5 @@ Portal expanded; see portal.md for exact scope, limitations and remaining requir
 Remaining: locally stored photos for all 47 materials, actual product photos, detailed technical illustration and complete visual tests. Generic line-art is not a substitute.
 
 Remaining: suitable imagery for 16 atlas entries and actual burn photos. 27 source photographs/textures stored locally.
+
+11 material images remain, plus actual burn samples, product screenshots, hardware and full parsers; next verification priority throttled-network measurements, Firefox/Safari and accessibility.

@@ -9,3 +9,6 @@ Portal candidate dated 2026-12-15: 40 public pages plus 404, local JS tools, 60 
 Latest design candidate: 40 routes share a compact header and grouped sidebar; mobile menu, atlas detail, comparison/settings sidebars and project previews. Original product and local tool functions retained. Image coverage is incomplete; see per-ID register. Actual browser and production checks must be reported separately.
 
 Atlas media revision: 27 actual WebP files committed with 31 cards mapped, 16 still missing. No external image toggle or hosts; local images load automatically. Source credits and resize/format conversion notices present. Production verification remains separate.
+
+## Current source revision — UX/performance
+Deployed baseline 0d8c940 confirmed successful before audit. Candidate: 40 public pages, compact shell and drawer, lazy tools, atlas 36/47 mapped cards (32 WebP), tool groups and corrected generators/file handling. Browser candidate test evidence recorded separately; final deployment must be verified. No changes to desktop repository or updater.

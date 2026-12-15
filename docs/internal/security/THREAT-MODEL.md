@@ -15,3 +15,5 @@ Portal adds untrusted local text/image input, same-origin modules, blob preview/
 External image exception: after opt-in, only ambientCG and Wikimedia image hosts may be contacted. No referrer, no external scripts, no file transmission; providers receive network metadata. Links are user-initiated. No server proxy.
 
 External image exception removed: all material thumbnails are same-origin static files; source links are user-initiated. No third-party image traffic or user file transmission.
+
+Revision 3: invalid numeric/QR/raster inputs rejected, stale Lab export invalidated on new input, file read generation guard prevents old asynchronous overwrite. Same-origin CSP unchanged; external-image exception remains retired.

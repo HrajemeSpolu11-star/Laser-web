@@ -7,3 +7,5 @@ The site is static: 14 HTML pages, shared CSS, local images and a custom 404. Th
 Revision: shared static shell in each HTML, accessible without JS and collapsed on mobile with script. Fifth ES module material-media.js records provenance. CSP permits opt-in images only from ambientCG and Wikimedia. Inputs and computations remain local.
 
 Atlas uses local images only again; CSP img-src 'self' blob: and connect-src 'none'. Original URLs remain provenance data and source links only.
+
+Current: shell.js (~2.6 kB) on all 40 public pages, portal.js and four data/core modules dynamically loaded only for workspaces. Versioned asset URLs avoid old cache collisions. No new runtime server API or external service.

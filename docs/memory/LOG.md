@@ -8,3 +8,5 @@
 2026-12-15: owner rejected oversized illustrations and repeated navigation. Replaced with responsive shell and specialized panels, sourced material references, regenerated six project geometry previews. Owner explicitly authorised main. No desktop repository changes or manual Actions.
 
 2026-12-15: recovered image bytes through Cloudflare browser rendering, resized/encoded source images as WebP, uploaded actual Git blobs, removed external opt-in and restored local-only image policy. No GitHub Actions manually invoked.
+
+2026-12-15: full route/document inventory and runtime review; production mobile measurements, candidate browser screenshot and interaction checks; compact atlas, drawer, lazy loading, direct search, grouped tools, validation and stand outline fixes. Five added, six replaced WebP files. No Actions manually invoked.

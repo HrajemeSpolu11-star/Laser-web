@@ -7,3 +7,5 @@ Web je statický: 14 HTML stránek, sdílený CSS, lokální obrázky a vlastní
 Revize: statický obal je vložen v každém HTML; bez JS je navigace dostupná, se skriptem se na mobilu sbalí. Pátý ES modul material-media.js drží zdrojová data. CSP dovoluje volitelné externí obrázky pouze od ambientCG a Wikimedia. Vstupy a výpočty zůstávají lokální.
 
 Atlas znovu používá výhradně lokální obrázky; CSP img-src 'self' blob: a connect-src 'none'. Originální URL zůstávají pouze evidencí původu a odkazy na zdroje.
+
+Aktuálně: shell.js (~2,6 kB) na všech 40 veřejných stránkách; portal.js a čtyři datové/výpočetní moduly se načítají dynamicky jen u pracovních ploch. Verze URL zabraňuje střetu s předchozí hodinovou cache. Bez nových serverových API nebo externích služeb v běžném provozu.
