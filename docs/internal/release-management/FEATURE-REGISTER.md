@@ -10,3 +10,5 @@
 | WREQ-07 | Maintenance | local checker, change log, isolated review |
 | WREQ-08 | Asset provenance | review permission before commercial use |
 Source work is not proof of acceptance. See test results and release gate.
+
+Portal availability: calculators, lexical G-code/GRBL/SVG inspection, catalogue filter/compare, material filter, SVG geometry/QR/calibration, grayscale/threshold/dither, pixel-run SVG, digital relief mask, search and local feedback report. Partial: geometric inspection, project library, academy, diagnostics, independent Lab. Not open: accounts, commerce, public sharing, real images, measured board revisions, exact desktop algorithm port.

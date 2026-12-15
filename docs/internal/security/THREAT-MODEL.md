@@ -9,3 +9,5 @@ Assets: integrity of marketing claims, source repository, hosting account, publi
 | external tracking | no third-party assets/analytics in source | provider logs and settings unknown |
 | denial or stale cache | static assets and short asset cache | provider outages, cache invalidation |
 No user data collection in site code. Never infer absence of hosting logs from the static source. Access controls and runtime verification remain open.
+
+Portal adds untrusted local text/image input, same-origin modules, blob preview/download, local theme preference. Limits: 200 kB text, 8 MB image, 20 MP decoded image check, 512 px output, 17 ASCII QR characters. Browser image decoding can allocate before dimension checks; keep bounded file size. Do not mount imported SVG or grant network/device access.

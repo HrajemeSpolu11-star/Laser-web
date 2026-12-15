@@ -6,3 +6,5 @@
 - [Evidence obsahu](CONTENT-REGISTER.md), [testování](testing/README.md)
 - [Interní dokumentace](internal/README.md), [právní brána](legal/README.md)
 Documents outside public/ are not served by the asset configuration. Repository visibility is a separate access-control boundary; do not store confidential data here.
+
+Portal: [CZ](cs/portal.md), [EN](en/portal.md), [architecture decision](decisions/ADR-004-local-portal.md), [tests](testing/results/2026-12-15-portal.md).

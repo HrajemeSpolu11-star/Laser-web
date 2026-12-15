@@ -35,3 +35,6 @@ ChatGPT — 13. 12. 2026: vytvořen první statický základ CZ/EN, vycházejíc
 
 ## Audit a dokumentace — 15. 12. 2026
 Opravný kandidát aktualizuje zdrojovou informaci na 0.10.24 a zachovává historickou evidenci testů. Nová [dokumentace](docs/README.md), [aktuální stav](docs/memory/STATUS.md), [audit](docs/audits/2026-12-15-web-audit.md) a [testy](docs/testing/README.md). Lokální kontrola: `python3 scripts/check_site.py`. Předchozí datum a čísla výše jsou historie, ne aktuální stav. Žádné nové závislosti ani Actions.
+
+## Portal expansion (2026-12-15)
+40 paired public routes plus 404. See docs/cs/portal.md and docs/en/portal.md. Local tools: calculators, lexical file inspection, QR (ASCII 1–17), calibration geometry, SVG generators, image processing, relief masks, catalogues, search, feedback. No laser control, account, payments or uploads. Run `python3 scripts/check_site.py` and `node --test scripts/tool-core.test.mjs`.

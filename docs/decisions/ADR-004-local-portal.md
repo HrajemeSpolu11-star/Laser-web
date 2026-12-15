@@ -1,0 +1,2 @@
+# ADR-004: Local portal tools
+Keep existing static deployment; no external dependencies, server routes, analytics, scheduled jobs or hardware APIs. Permit same-origin module scripts and local blob previews with network and device restrictions retained. Use explicit bounded independent web algorithms; do not claim desktop parity. Separate commercial/customer features from informational pages until reviewed.

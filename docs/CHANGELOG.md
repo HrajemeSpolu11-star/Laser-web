@@ -8,3 +8,6 @@
 14 product routes, bilingual navigation, product mark, metadata and source-based feature catalogue.
 ## 2026-12-13
 Initial static product presentation.
+
+## 2026-12-15 — portal expansion
+13 new paired routes, 60 new SVG illustrations (13 technical + 47 illustrative swatches), catalogue snapshot, light/dark mode, local tools and documentation. No commercial activation. Desktop project unchanged.

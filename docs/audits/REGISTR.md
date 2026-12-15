@@ -15,3 +15,5 @@ P0 kritická, P1 vysoká, P2 střední, P3 nízká. S = oprava ve zdroji; O = ot
 | WEB-11 | P2 | živé HTTP, vizuální a asistivní testy chybí | O |
 | WEB-12 | P3 | ruční duplicita HTML šablon | O; kontrola parity, bez frameworku |
 [Protokol](2026-12-15-web-audit.md).
+
+Portal expansion: WEB-13 local computation with bounded input and same-origin CSP; WEB-14 catalogue provenance; WEB-15 browser/HTTP and full geometry checks outstanding; WEB-16 commercial/public account gates retained.

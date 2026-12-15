@@ -6,3 +6,5 @@ Read [current status](docs/memory/STATUS.md) first, then the relevant document. 
 - Before a change, identify routes and paired languages; after it, run python3 scripts/check_site.py locally. Record actual results separately from planned tests. Review release gate and content register. Do not claim deployment or browser tests without evidence.
 - Keep source versions, published artefacts, historic test results and plans separate. No certification, accuracy or compatibility guarantees.
 - Never edit the separate laser repository for a website-only task.
+
+Portal policy: permit only checked same-origin ES modules, no arbitrary scripts, external resources, network APIs or device APIs. Local blob previews/downloads only. Run python3 scripts/check_site.py and node --test scripts/tool-core.test.mjs before release. Browser, CSP and production verification remain separate gates.

@@ -3,3 +3,5 @@ Scope: static HTML, CSS, local images and Cloudflare asset configuration. No app
 Report suspected security problems privately to the project owner through an approved channel; no public disclosure of exploitable details, secrets or customer data. A dedicated verified public contact is pending; do not invent one. Do not test production destructively.
 Default policy: no scripts, forms, frames, external assets or connection APIs; restrict write permissions; review changes before deployment. Cloudflare account protection, operational logs, domains and actual response headers require separate verification.
 See [threat model](docs/internal/security/THREAT-MODEL.md), [incident response](docs/internal/security/INCIDENT-RESPONSE.md) and [release checklist](docs/internal/release-management/RELEASE-CHECKLIST.md).
+
+Portal exception: script-src 'self', img-src 'self' blob:; connect-src 'none', form-action 'none', no device APIs. Local input bounds and textContent/DOM construction; untrusted SVG is parsed, never inserted into page. No telemetry or data transfer by tool code. File decode and browser testing still require verification.

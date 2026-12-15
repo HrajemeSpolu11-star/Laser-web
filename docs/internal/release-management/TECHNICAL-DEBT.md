@@ -8,3 +8,5 @@
 | TD-05 | no verified public privacy/operator details | P1 | legal review and approved text |
 | TD-06 | social preview uses existing logo, not a dedicated share image | P3 | verified image dimensions/platform appearance |
 | TD-07 | source snapshot updated manually | P2 | explicit editorial review at each authorised release |
+
+Portal debt: real browser/live checks, desktop tracing parity, full G-code modal/geometry analysis, full SVG geometry analysis, joint generator, full QR versions/encoding, searchable full article content, real screenshots/burn photographs, physically verified board database, public accounts/commerce/community. No fake production claims.
