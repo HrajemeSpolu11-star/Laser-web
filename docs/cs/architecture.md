@@ -9,3 +9,5 @@ Revize: statický obal je vložen v každém HTML; bez JS je navigace dostupná,
 Atlas znovu používá výhradně lokální obrázky; CSP img-src 'self' blob: a connect-src 'none'. Originální URL zůstávají pouze evidencí původu a odkazy na zdroje.
 
 Aktuálně: shell.js (~2,6 kB) na všech 40 veřejných stránkách; portal.js a čtyři datové/výpočetní moduly se načítají dynamicky jen u pracovních ploch. Verze URL zabraňuje střetu s předchozí hodinovou cache. Bez nových serverových API nebo externích služeb v běžném provozu.
+
+Revize 4: sdílený statický `scripts/brand-layout.mjs` generuje horní nabídku a úvod obou jazyků; `node scripts/apply-brand.mjs` lokálně obnoví HTML bez instalace závislostí. `brand.css?v=4` a `shell.js?v=4` jsou verzované, původní `portal.js?v=3` a výpočetní jádro zůstávají beze změny. Třináct samostatných WebP v `public/assets/showcase/` obsluhuje stejný origin. Žádné nové API nebo externí obrázková služba.

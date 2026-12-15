@@ -18,3 +18,5 @@ Redesign: grouped navigation, mobile hamburger with Escape closure, compact intr
 Atlas: local WebP display automatic, 27 distinct files and 31 mapped entries including 4 named category examples, 16 missing. Earlier external preview is retired.
 
 Current UX acceptance: 20 CZ/EN route pairs, local-only assets and scripts, 36 atlas cards with 32 images; shell and tool loading separated, drawer keyboard, tabbed tool groups, direct record links, closed stand outlines, validation. Full account/sales/physical verification remain open.
+
+Revision 4 current UX: six image-led portal entries, top navigation/disclosures, full-width cinematic hero, six-image scrollable gallery with lightbox, dark/orange and optional warm light theme, mobile drawer, contextual workspace sidebar. 13 local illustrations. All existing 10 tool handlers unchanged. No account/payment activation, no real production sample claim.

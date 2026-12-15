@@ -8,3 +8,5 @@ Remaining: locally stored photos for all 47 materials, actual product photos, de
 Remaining: suitable imagery for 16 atlas entries and actual burn photos. 27 source photographs/textures stored locally.
 
 11 material images remain, plus actual burn samples, product screenshots, hardware and full parsers; next verification priority throttled-network measurements, Firefox/Safari and accessibility.
+
+Approved visual direction implemented; next image priorities are actual desktop screenshots, identified machine/board photos, real burn results and the remaining 11 atlas references. Do not equate illustrative artwork with physical output.

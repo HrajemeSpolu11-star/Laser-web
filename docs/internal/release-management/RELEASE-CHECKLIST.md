@@ -15,3 +15,5 @@ Redesign checks: all 40 routes use exactly one grouped sidebar; 320/375/768/1024
 Current atlas acceptance: every image path resolves to a local WebP, source and licence recorded, author and conversion notice where applicable, no external preview toggle or external CSP host, missing cards show text; validate real production separately.
 
 Revision 3 checks: versioned shell.js entry, lazy workspace import, no duplicate theme, menu Escape/focus, atlas search/reset/detail, local image mapping, tools panel selection, direct result links, stale invalid file state, QR and stand geometry. Record actual production deployment separately.
+
+Revision 4: verify 40 routes + 404; versioned brand.css/shell.js, six home entries and gallery tiles, 13 local image SHA matches, actual desktop/mobile rendering, dropdown/Escape, drawer/inert, gallery scroll/modal/focus, dark/light switch, workspaces and link integrity. Actual production deployment and remaining cross-browser verification separate.

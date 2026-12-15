@@ -1,0 +1,8 @@
+# Approved brand verification — 2026-12-15
+
+- All 41 HTML files inspected in three batches: 898 + 984 + 913 = 2795 source assertions, zero failures. Includes local links, fragments, headings, IDs, markup, single sidebar/top navigation and versioned shell/brand stylesheet.
+- 13 local WebP blob SHA values matched independently calculated local hashes; 131240 bytes.
+- Actual Chromium candidate rendering (assembled from stored HTML/CSS and embedded exact local image bytes, not deployed URL): Czech desktop 1440×900 and mobile 390×900 visually inspected. Follow-up interaction harness for both languages at 390 and 1440 passed 4/4 cases (13+14+13+14 = 54 assertions), including all 13 decoded images, no horizontal overflow, six entrance links, six gallery tiles, hidden home sidebar, drawer/Escape/inert or desktop dropdown/Escape, gallery scroll, dialog open/close, theme toggle.
+- Czech desktop refined candidate: hero 309.59 px; headline 93.97 px, first entrance starts y=371.59, gallery starts y=588.59. Mobile 390: two-column entrance grid; no overflow.
+- Workspace candidate Chromium: materials, Lab, tools, projects, search at 390 and 1440; 10/10 cases, 40 assertions. Tool mount, no horizontal overflow, atlas 47 cards/filter/detail, Lab canvases, grouped tools and G-code inspection, SVG preview, deep link search. Candidate workspace harness blocks image requests; actual production loading remains separate. Original tool core and portal.js unchanged.
+- Python checker updated, not executed via local CLI in this environment. No GitHub Actions manually invoked. Not a complete accessibility, Firefox/Safari or physical-device certification. Production deployment status to be checked separately.

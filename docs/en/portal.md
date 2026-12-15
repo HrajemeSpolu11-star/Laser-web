@@ -18,3 +18,5 @@ All 40 pages share grouped navigation. Atlas provides six categories, status fil
 Local image library: 27 WebP files, 31 of 47 material cards (four labelled broad-category examples). Images load automatically; previous external toggle removed.
 
 Revision 3: atlas sorting, reset, photo filter and direct record links; 32 local images / 36 of 47 cards. Tools have three switchable groups. Lab coalesces redraws per frame and invalidates prior export on changed input. Stand generator uses two closed outlines instead of overlapping paths; still a sketch requiring verification.
+
+Revision 4: six main destinations (software, atlas, projects, academy, tools, support), detailed routes in navigation/search, no duplicated 13-card wall. Gallery is illustrative inspiration rather than a new database of actual projects. Existing calculations, analysis, generators, Lab, Relief, atlas, search and documentation remain intact.

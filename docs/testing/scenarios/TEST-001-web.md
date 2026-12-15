@@ -13,3 +13,5 @@ Redesign scenarios: navigation open/close via hamburger and Escape, no-JS naviga
 Updated atlas scenario: automatic same-origin imagery for 31 cards, 27 unique WebP files, explicit missing image text on 16 cards, source and licence credits; no external preview toggle or external image request.
 
 Current revision: 40 routes + 404; shell module on public pages, lazy module on workspace only; drawer backdrop, Escape/focus, no-JS navigation; atlas 47 entries, 36 mapped images, 32 files, filter/reset/sort/detail, direct search links, tool panel selection, valid/invalid uploads, QR bounds and stand outline. Browser harness covers selected scenarios, not every browser or physical output.
+
+Revize 4: desktop top navigation, 6 clickable entrances, 6 gallery images, 13 verified local assets, no homepage sidebar, drawer at ≤1190 px, Escape/inert/focus, horizontal gallery scroll and dialog close, dark default/light switch, all original tool routes. Both languages at 390 and 1440; test candidate and production separately.

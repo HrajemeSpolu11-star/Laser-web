@@ -8,3 +8,5 @@ Zbývá doplnit lokálně uložené fotografie všech 47 materiálů, skutečné
 Zbývá doplnit vhodné obrázky pro 16 položek atlasu a skutečné fotografie výpalků. 27 zdrojových snímků/textur je již lokálně uloženo.
 
 Zbývá 11 materiálových snímků, skutečné fotografie výpalků, produktové screenshoty, hardware a plný parser; další priorita reálná měření rychlosti s omezením sítě, Firefox/Safari a přístupnost.
+
+Schválený vizuální směr je implementován; další grafické priority jsou autentické screenshoty desktopu, fotografie konkrétních strojů/desek, výsledků gravírování a 11 chybějících materiálových referencí. Nenahrazovat ilustrační obrázky za tvrzení o skutečném produktu.

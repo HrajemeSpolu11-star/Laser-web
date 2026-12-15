@@ -47,3 +47,6 @@ Opravný kandidát aktualizuje zdrojovou informaci na 0.10.24 a zachovává hist
 
 ## Audit ergonomie a výkonu — 15. 12. 2026
 40 dvojjazyčných cest + 404, 32 lokálních WebP / 36 z 47 karet, 11 bez doloženého snímku. Samostatný 2,6 kB shell, pracovní moduly pouze na stránkách nástrojů; kompaktní atlas, vysouvací menu, přepínač skupin nástrojů, vyhledávání s přímými odkazy. Předchozí odstavce jsou historie. Viz [audit](docs/audits/2026-12-15-ux-performance.md) a [testy](docs/testing/results/2026-12-15-ux-performance.md). Bez instalace závislostí: `npm test` a `npm run check` (Node/Python).
+
+## Schválený vizuální směr — 15. 12. 2026
+Oranžovo-černý fotografický koncept je nyní výchozí. Hlavní stránka bez boční navigace: horní nabídka, skutečné výřezy z odsouhlaseného AI návrhu, šest vstupů do portálu, interaktivní galerie a přehled schopností. 40 veřejných stránek + 404 sdílí nový vizuální systém; pracovní stránky zachovávají kontextovou navigaci. 13 lokálních WebP (131 240 B), bez změny výpočetního jádra nebo desktopové aplikace. Vizuály jsou ilustrace, nikoli fotografie skutečných výpalků ani screenshoty aplikace. Viz `docs/cs/design-system.md` a `docs/internal/assets/SHOWCASE-IMAGE-MAP.md`.

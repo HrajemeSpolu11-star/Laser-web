@@ -9,3 +9,5 @@ Revision: shared static shell in each HTML, accessible without JS and collapsed 
 Atlas uses local images only again; CSP img-src 'self' blob: and connect-src 'none'. Original URLs remain provenance data and source links only.
 
 Current: shell.js (~2.6 kB) on all 40 public pages, portal.js and four data/core modules dynamically loaded only for workspaces. Versioned asset URLs avoid old cache collisions. No new runtime server API or external service.
+
+Revision 4: shared static `scripts/brand-layout.mjs` generates header and home in both languages; `node scripts/apply-brand.mjs` regenerates HTML locally without dependencies. Versioned brand.css/shell.js v4, unchanged portal.js v3 and tool core. Thirteen local WebPs under public/assets/showcase; no new API or external image service.

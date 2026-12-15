@@ -17,3 +17,5 @@ External image exception: after opt-in, only ambientCG and Wikimedia image hosts
 External image exception removed: all material thumbnails are same-origin static files; source links are user-initiated. No third-party image traffic or user file transmission.
 
 Revision 3: invalid numeric/QR/raster inputs rejected, stale Lab export invalidated on new input, file read generation guard prevents old asynchronous overwrite. Same-origin CSP unchanged; external-image exception remains retired.
+
+Revision 4 UI adds disclosure menu and local image gallery dialog. Static markup, textContent for labels, same-origin assets, no network APIs. Mobile navigation blocks main/footer while open; Escape and focus handling verified in browser harness. No change to CSP or local file processing.

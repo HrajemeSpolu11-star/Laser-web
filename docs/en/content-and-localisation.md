@@ -6,3 +6,5 @@ Home, features, Trace Studio, compatibility, help, development and licences exis
 New UI is paired CZ/EN, material IDs unchanged. Source title/author/license must not be distorted in translation. Photos and reference textures are not burn results.
 
 Revision 3: material provenance, concise labels and precise wood species from the source image description. Search deep links preserve language.
+
+Revision 4: both languages share six entry images, gallery labels and equivalent routes. Mock app/burn imagery has visible illustrative labels; no invented project counts, verified settings or customers.

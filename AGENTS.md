@@ -14,3 +14,5 @@ Current design: compact shared header, grouped sidebar, mobile toggle, content-s
 Current material media policy: local WebP files only; historical external preview opt-in is superseded. Source/author/licence and transformation recorded, missing images stay explicit. Do not re-enable external image hosts without owner approval.
 
 Current shell: versioned shell.js + lazy workspace import; preserve CSP, compact mobile layout, keyboard focus, query links and real browser evidence. Earlier external-image exception is obsolete. Do not trigger GitHub Actions. Test pure core and actual browser separately.
+
+Current approved design: cinematic black/charcoal/orange, use `brand.css?v=4` over the existing workspace styles. Home must not have a visible desktop sidebar or the old 13 uniform cards. Keep approved individual illustration crops, six entry panels, navigation, responsive gallery and actual content. Maintain `scripts/brand-layout.mjs` as shared generator. Do not invent app screenshots, real burns or commercial availability. No external graphics service or manual Actions.

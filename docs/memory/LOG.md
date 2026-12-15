@@ -10,3 +10,5 @@
 2026-12-15: recovered image bytes through Cloudflare browser rendering, resized/encoded source images as WebP, uploaded actual Git blobs, removed external opt-in and restored local-only image policy. No GitHub Actions manually invoked.
 
 2026-12-15: full route/document inventory and runtime review; production mobile measurements, candidate browser screenshot and interaction checks; compact atlas, drawer, lazy loading, direct search, grouped tools, validation and stand outline fixes. Five added, six replaced WebP files. No Actions manually invoked.
+
+2026-12-15: owner approved the orange-black cinematic concept. Extracted 13 individual image crops from original concept, WebP-encoded, validated exact Git blob hashes. Rebuilt page shell/navigation and both homepages, retained all routes and existing tools, added accessible gallery controls. Updated brand docs and regression checks. No external graphic service used for these assets, no manual Actions.

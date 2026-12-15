@@ -6,3 +6,5 @@ Portal: use node --test scripts/tool-core.test.mjs alongside python3 scripts/che
 When changing navigation preserve paired tree, one current link and no-JS access. New image sources require material-media.js and register updates; verify rights and actual content.
 
 Use `npm test` and `npm run check` without installing dependencies. Regenerate static previews when generator geometry changes; test boundary conditions. Validate keyboard and actual rendering for filters and navigation.
+
+For shared header/home changes edit scripts/brand-layout.mjs, run `node scripts/apply-brand.mjs`, then `npm run check` and `npm test`. Approved visual reference takes precedence over generic card walls. Record origin, dimensions and licence for new images; never present illustrations as real burns.

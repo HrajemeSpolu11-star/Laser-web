@@ -18,3 +18,5 @@ Všech 40 stran sdílí strom navigace. Atlas má šest kategorií, stavové fil
 Lokální obrazová knihovna: 27 WebP souborů, 31 ze 47 materiálových karet (čtyři označené příklady obecných kategorií). Obrázky se načítají automaticky; dřívější externí přepínač byl odstraněn.
 
 Revize 3: atlas řadí podle názvu, má reset filtrů a filtr s obrázkem; vyhledávání otevírá konkrétní záznam. 32 lokálních obrázků / 36 z 47 karet. Nástroje mají tři přepínatelné skupiny. Lab slučuje překreslování do snímku, při změně vstupu ruší starý export. Generátor stojánku používá dva uzavřené obrysy místo překrývajících se drah; stále pouze náčrt k ověření.
+
+Revize 4: šest hlavních vstupů (Software, Atlas, Projekty, Akademie, Nástroje, Podpora); podrobné funkce dostupné horními nabídkami a vyhledáváním, bez duplicitní stěny 13 karet. Galerie je inspirace, nikoli nová databáze skutečných projektů. Dosavadní kalkulačky, analýzy, generátory, Lab, Relief, atlas, vyhledávání a dokumentační obsah zůstaly zachované.

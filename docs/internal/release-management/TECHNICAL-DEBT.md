@@ -16,3 +16,5 @@ Material photo debt: download and verify all missing matching asset bytes, resiz
 Local atlas image debt reduced to 16 of 47 entries without suitable imagery. Actual production sample evidence remains outstanding. Do not substitute generic pictures for distinct plastics, treatments or tanning methods.
 
 Latest audit reduced image debt to 11 cards. Browser rendering and interaction evidence now exists for selected layouts and all 10 workspace handlers in both languages under a test harness; Firefox/Safari, screen readers, real device/slow network, full route visual regression, production HTTP/header audit and full asset image verification remain open.
+
+Current design uses owner-approved concept crops (hero 993×301, thumbnails around 200×135); genuine high-resolution app screenshots, physical project photography and real named machine/board images still outstanding. Preserve clear illustrative labelling. 11 material entries still missing images. Firefox/Safari and comprehensive real-device validation still open.

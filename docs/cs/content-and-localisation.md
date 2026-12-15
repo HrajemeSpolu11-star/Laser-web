@@ -6,3 +6,5 @@ Nových 13 sekcí má párové CZ/EN stránky; index a ovládání jsou dvojjazy
 Nové UI přeloženo do CZ/EN, identifikátory materiálů beze změny. Zdrojový název/autor/licence nesmí být překladem zkreslen. Fotografie a referenční textury nejsou výsledky výpalu.
 
 Revize 3: materiálové zdroje, krátké popisky a přesné druhy dřevin z originálního popisu fotografie. Přímé odkazy vyhledávání zachovávají odpovídající jazyk.
+
+Revize 4: obě jazykové verze sdílejí šest obrazových vstupů, popisky galerie a stejné cesty. Ilustrační záběry aplikace a výpalků mají viditelné označení; nepoužívat smyšlené počty projektů, ověřených parametrů nebo zákazníků.

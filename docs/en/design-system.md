@@ -10,3 +10,6 @@ Light neutral base, green accent, dark mode by saved preference. Desktop uses to
 Local reference photographs/textures: atlas automatically loads same-origin WebP. Cards crop the preview; details retain aspect ratio. Missing images stay explicitly marked. Source, author, licence and WebP conversion are displayed.
 
 Revision 3: mobile overlay drawer with backdrop, compact header/intros, photo-first card with short status and attribution; longer copy in detail. Advanced filters disclose on demand, two columns from 351 px. Tool groups have switchable panels. 360/1440 px layout tests recorded separately.
+
+## Revision 4 — approved orange/black design
+The selected 2026-12-15 concept is the visual reference. Default palette #111110, #1b1b1a, #ff9c4a and #ff8b28; optional warm light mode. Full-width photographic-style hero, six image-led entry links, horizontal gallery/dialog and capability strip; no desktop sidebar on the homepage. Native top disclosures; drawer at ≤1190 px, contextual sidebar on wide workspaces only. Individual WebP crops from the approved AI concept are illustrations, not actual screenshots or burn photographs. `brand.css?v=4` extends the existing workspace CSS rather than embedding the whole mockup.

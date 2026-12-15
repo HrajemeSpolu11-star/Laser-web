@@ -20,3 +20,6 @@ Added 27 independently sourced WebP files, mapped to 31 atlas entries including 
 
 ## 2026-12-15 — ergonomics and runtime audit
 Compact atlas (measured mobile first-card height 470→282 px in pre-release browser comparison before additional image changes), drawer navigation and Escape/focus, theme icon, lazy workspace code, frame-coalesced filters/image previews, direct search links, grouped tools, stale file/export fixes, QR/numeric/raster validation and closed stand outlines. Five additional material images plus six corrected image files; 32 files / 36 mapped cards. No desktop or deployment configuration changes.
+
+## 2026-12-15 — approved cinematic brand (revision 4)
+Adopted owner-selected black/orange concept: 13 verified local WebP crops from the original approved design, photographic hero, six section links, scrollable gallery/lightbox, compact value strip, full top navigation and responsive drawer. 40 public pages and 404 styled consistently, contextual sidebar only on desktop workspaces, theme defaults dark. Shared layout generator and check updated; all existing content/tools retained. No paid service or desktop changes.

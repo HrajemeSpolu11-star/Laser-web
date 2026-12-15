@@ -8,3 +8,5 @@ Historie: dřívější externí opt-in byl odstraněn.
 Ověřte v produkci lokální cesty /assets/material-photos/*.webp a absenci externího načítání. 16 karet zatím nemá doložený obrázek.
 
 Aktuální obrázky: lokální WebP, 32 souborů / 36 karet. Ověřit modulové MIME a verze v produkci, žádné automatické externí náhledy.
+
+Revize 4: stejné Cloudflare nasazení z main, žádná změna wrangler nebo CSP. Ověřit brand.css?v=4, shell.js?v=4, třináct lokálních WebP a načtení existujících pracovních modulů. Volba vzhledu má lokální klíč paprsek-theme-v4 (výchozí tmavý).

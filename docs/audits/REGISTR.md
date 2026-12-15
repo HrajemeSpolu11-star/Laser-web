@@ -23,3 +23,5 @@ WEB-17: oversized headers and repeated navigation addressed by responsive shell.
 WEB-18 local asset follow-up: 27 actual WebP files, 31 covered cards, automatic display, local CSP restored. 16 outstanding; no claim of complete atlas photography.
 
 WEB-20: mobile atlas density and filter performance improved; WEB-21: drawer and navigation focus; WEB-22: lazy shell and workspace loading; WEB-23: invalid input/stale result/stand geometry; WEB-24: direct search and tool grouping; WEB-25: material image provenance corrected and five gaps filled; WEB-26: cross-browser, full visual/HTTP and physical evidence still pending.
+
+WEB-27: owner-rejected uniform green cards replaced by exact approved cinematic visual composition; WEB-28: common top navigation and contextual workspaces; WEB-29: local concept image provenance and truthful labels; WEB-30: responsive/interaction checks. See approved-brand audit. Outstanding real-device and cross-browser evidence retained.

@@ -14,3 +14,5 @@ Supersedes display of 47 original procedural swatches: retained in Git history/s
 Current media register: ../assets/MATERIAL-IMAGE-MAP.md. 27 actual local WebP derivatives of licensed ambientCG, Poly Haven and Wikimedia reference images, 31 mapped cards. Attribution and resize notices displayed; CC BY-SA derivatives retain their source licences. No actual burn photographs claimed.
 
 Revision 3: 32 actual WebP files, 36 mapped cards. New images: black anodized aluminium heatsinks, ABS granules, synthetic leather, poplar, basswood. Replaced denim with real denim photo; five wood views replaced with numbered CC0 montage crops. Source and derivative notices in material map.
+
+Revision 4: 13 original AI-concept image crops selected and approved by the owner, transformed to WebP; see ../assets/SHOWCASE-IMAGE-MAP.md for crop details and exact SHA. Do not present as actual physical output or app screenshot. The original source includes an illustrative laser head and mock UI; no independent third-party photos used in showcase. Existing 32 material-reference assets unchanged.

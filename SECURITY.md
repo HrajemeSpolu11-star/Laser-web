@@ -11,3 +11,5 @@ Historical design (retired): atlas images required explicit user opt-in. Only ac
 Atlas now serves local WebP only. Removed external image hosts from CSP; img-src 'self' blob: restored, connect-src none. Source/licence links are user-initiated. Prior external-image exception is superseded.
 
 Current policy: same-origin ES modules only, img-src 'self' blob:, connect-src 'none', no external image loads, forms, payment or device interfaces. Audit hardens invalid input and stale file/preview state; input size bounds remain. Earlier external-image paragraph is historical.
+
+Brand revision 4: same-origin local WebP and stylesheet, native details navigation and gallery dialog; no external image sources, uploads, account auth or extra API calls. Keyboard focus is returned on modal close and drawer closure. Mobile drawer makes main/footer inert. Existing CSP and deployment are unchanged.

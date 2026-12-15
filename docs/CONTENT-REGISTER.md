@@ -25,3 +25,5 @@ Separate `public/assets/material-media.js` records every material ID, group, ris
 Material references are now served locally: 27 files, 31 of 47 cards, four explicitly identified broad-category examples. Current source evidence is material-media.js and MATERIAL-IMAGE-MAP.md. Reference images do not certify chemical or laser properties.
 
 Current media coverage: 32 WebP files, 36 of 47 cards, 11 pending. Replaced inaccurate denim and five wood sphere/veneer samples with source photographs. Wood montage numbered crop provenance and attribution in MATERIAL-IMAGE-MAP.md. All images are reference examples, not evidence of coating, chemistry or burns.
+
+Revision 4: showcase assets are cropped AI concept illustrations from the exact owner-approved design. Not photographs of physical material/engraving, not actual screenshots/videos, not available projects. Gallery labels and UI disclaimers explicitly distinguish them; actual material atlas still has 32 source WebP files / 36 cards, 11 missing. No claims of thousands of projects, verified universal parameters, live accounts or open sales.

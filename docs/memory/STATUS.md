@@ -12,3 +12,6 @@ Atlas media revision: 27 actual WebP files committed with 31 cards mapped, 16 st
 
 ## Current source revision — UX/performance
 Deployed baseline 0d8c940 confirmed successful before audit. Candidate: 40 public pages, compact shell and drawer, lazy tools, atlas 36/47 mapped cards (32 WebP), tool groups and corrected generators/file handling. Browser candidate test evidence recorded separately; final deployment must be verified. No changes to desktop repository or updater.
+
+## Current source revision — approved orange/black design
+Owner selected exact visual concept; implemented its 13 cropped illustration assets, full-width home hero, six image entry panels, horizontal inspiration gallery, top menu and shared palette on all 40 pages. Desktop sidebar contextual only on workspaces, hidden on landing/information pages. Tool/core and material data unchanged. Candidate browser and static checks recorded; final production status checked separately. No Runway or additional graphic service used for the implemented assets.

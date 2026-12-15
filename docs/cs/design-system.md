@@ -10,3 +10,6 @@ Světlý neutrální základ, zelený akcent, tmavý režim podle uložené volb
 Lokální referenční fotografie/textury: atlas automaticky načítá WebP ze stejného webu. Náhledy v kartě využívají výřez; detail zachovává poměr stran. Chybějící fotografie zůstávají označené textem. Původ, autor, licence a převod WebP jsou uvedeny.
 
 Revize 3: mobilní vysouvací navigace se zatemněním, kompaktní horní lišta, menší úvody, materiálová karta s fotografií, stručným stavem a licencí; delší informace v detailu. Pokročilé filtry pod rozbalovacím prvkem, 2 sloupce od 351 px. Skupiny nástrojů mají vlastní přepínatelné panely. Test 360 px a 1440 px, viz výsledky.
+
+## Revize 4 — schválený oranžovo-černý návrh
+Závazná předloha je zvolený koncept ze dne 15. 12. 2026. Výchozí paleta: #111110, #1b1b1a, #ff9c4a a #ff8b28; volitelný teplý světlý režim. Hlavní stránka bez levého panelu, plnošířkový obrazový hero, šest obrazových vstupů, vodorovná galerie s dialogem a přehled možností. Desktopová horní nabídka má rozbalovací skupiny, do 1190 px vysouvací hamburger; pracovní stránky mají kontextový levý panel pouze na široké obrazovce. Vizuály jsou přesné samostatné výřezy ze schválené AI předlohy, ne snímky skutečné aplikace nebo výpalků. `brand.css?v=4` doplňuje původní pracovní styly, nepřebírá celý obrázek stránky.

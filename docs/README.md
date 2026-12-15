@@ -12,3 +12,5 @@ Portal: [CZ](cs/portal.md), [EN](en/portal.md), [architecture decision](decision
 Redesign reference: [CZ design](cs/design-system.md), [EN design](en/design-system.md), [image map](internal/assets/MATERIAL-IMAGE-MAP.md), [source rules](internal/assets/IMAGE-SOURCING-RULES.md).
 
 Latest [UX/performance audit](audits/2026-12-15-ux-performance.md) and [browser test evidence](testing/results/2026-12-15-ux-performance.md).
+
+Latest [approved design implementation](audits/2026-12-15-approved-brand.md), [browser evidence](testing/results/2026-12-15-approved-brand.md), [showcase image provenance](internal/assets/SHOWCASE-IMAGE-MAP.md).
