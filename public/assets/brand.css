@@ -72,3 +72,7 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 @media(min-width:1191px){.cinematic-hero{min-height:clamp(300px,21.5vw,360px)}.cinematic-copy{padding-block:27px 31px}.cinematic-copy h1{max-width:680px;font-size:clamp(36px,3.05vw,52px);line-height:1.07}.cinematic-hero .hero-image{mask-image:linear-gradient(to right,transparent 0%,#000 26%);width:76%;object-position:68% 50%}.cinematic-copy p{max-width:62ch}.entrance-copy h2{font-size:clamp(14px,1.12vw,18px);gap:7px}.entrance{min-height:207px}.home-inspiration{padding-block:19px 16px}.inspiration-copy h2{font-size:clamp(21px,1.7vw,28px)}.inspiration-copy .visual-disclaimer{margin-top:5px}}
 @media(max-width:1190px){.header-inner .menu-toggle{display:none}.js .header-inner .menu-toggle{display:inline-flex}.header-inner .brand-dot{margin-left:-7px}}
 @media(max-width:620px){.cinematic-copy h1 br{display:none}.cinematic-copy h1 br::after{content:" "}.cinematic-copy h1{max-width:20ch}.cinematic-copy .actions .button{min-height:44px}.header-inner .brand-dot{margin-left:-8px}}
+
+.entry-visual-note{position:absolute;bottom:7px;left:8px;color:#fff;background:#121212c9;border-radius:4px;padding:2px 6px;font-size:9px;line-height:1.3}
+.inspiration-dialog img{width:min(440px,90vw);height:auto;max-height:70vh;object-fit:contain}
+html:not(.js) .gallery-controls{visibility:hidden}
