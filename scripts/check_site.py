@@ -71,6 +71,9 @@ for route, page in pages.items():
     if route == "/404.html":
         require(any(t == "meta" and a.get("name") == "robots" and a.get("content") == "noindex" for t, a in tags), "404: missing noindex")
         continue
+    require(sum(t == "nav" and a.get("id") == "site-nav" for t, a in tags) == 1, f"{route}: single sidebar")
+    require(sum(t == "button" and a.get("aria-controls") == "site-nav" for t, a in tags) == 1, f"{route}: mobile menu")
+    require(not any("portal-links" in (a.get("class") or "").split() for _, a in tags), f"{route}: repeated link wall")
     english = route.startswith("/en/")
     cs = route[3:] if english else route
     en = "/en" + cs
