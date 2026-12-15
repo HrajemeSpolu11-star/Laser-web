@@ -47,7 +47,7 @@ for route, page in pages.items():
     require(len(ids) == len(set(ids)), f"{route}: duplicate ids")
     require(sum(t == "h1" for t, _ in tags) == 1, f"{route}: expected one h1")
     require(not any(t in {"iframe", "form", "object", "embed", "base"} or any(k == "style" or k.startswith("on") for k in a) for t, a in tags), f"{route}: prohibited markup")
-    require(all(a.get("type") == "module" and a.get("src") == "/assets/portal.js" for t, a in tags if t == "script"), f"{route}: unexpected script")
+    require(all(a.get("type") == "module" and a.get("src") == "/assets/shell.js?v=3" for t, a in tags if t == "script"), f"{route}: unexpected script")
     require(all("alt" in a for t, a in tags if t == "img"), f"{route}: missing image alt")
     require(sum(t == "caption" for t, _ in tags) == sum(t == "table" for t, _ in tags), f"{route}: missing table caption")
     for tag, attrs in tags:

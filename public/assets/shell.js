@@ -1,0 +1,13 @@
+// Lightweight shell: loaded on every route; tools only on workspaces.
+const en=document.documentElement.lang==='en',t=(c,e)=>en?e:c;
+const html=document.documentElement,header=document.querySelector('.header-inner'),sidebar=document.getElementById('site-nav'),menu=document.querySelector('.menu-toggle');
+const theme=document.createElement('button');theme.type='button';theme.className='theme-toggle';theme.setAttribute('aria-label',t('Přepnout světlý a tmavý vzhled','Toggle light and dark theme'));
+try{const v=localStorage.getItem('paprsek-theme');if(v==='light'||v==='dark')html.dataset.theme=v;}catch{}
+const syncTheme=()=>{const dark=html.dataset.theme==='dark';theme.textContent=dark?'☀':'◐';theme.setAttribute('aria-pressed',String(dark));theme.title=dark?t('Světlý vzhled','Light theme'):t('Tmavý vzhled','Dark theme');};
+theme.addEventListener('click',()=>{html.dataset.theme=html.dataset.theme==='dark'?'light':'dark';syncTheme();try{localStorage.setItem('paprsek-theme',html.dataset.theme)}catch{}});syncTheme();header?.append(theme);
+if(sidebar&&menu){
+ const mq=matchMedia('(max-width: 900px)');const backdrop=document.createElement('button');backdrop.type='button';backdrop.className='menu-backdrop';backdrop.hidden=true;backdrop.tabIndex=-1;backdrop.setAttribute('aria-label',t('Zavřít navigaci','Close navigation'));sidebar.before(backdrop);
+ const setMenu=(open,restore=false)=>{open=!!open&&mq.matches;sidebar.classList.toggle('is-open',open);menu.setAttribute('aria-expanded',String(open));backdrop.hidden=!open;html.classList.toggle('nav-open',open);if(open)sidebar.querySelector('a[aria-current=page],a')?.focus();else if(restore)menu.focus();};
+ menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true',true));backdrop.addEventListener('click',()=>setMenu(false,true));document.addEventListener('keydown',e=>{if(menu.getAttribute('aria-expanded')!=='true')return;if(e.key==='Escape'){e.preventDefault();setMenu(false,true);}if(e.key==='Tab'){const items=[menu,...sidebar.querySelectorAll('a')],i=items.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();items.at(-1)?.focus();}else if(!e.shiftKey&&i===items.length-1){e.preventDefault();menu.focus();}}});sidebar.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});mq.addEventListener('change',()=>setMenu(false));html.classList.add('js');
+}
+const root=document.querySelector('[data-tool]');if(root)import('./portal.js').catch(()=>{root.textContent=t('Nástroj se nepodařilo načíst. Obnovte stránku.','Tool failed to load. Reload the page.');root.setAttribute('role','alert');});

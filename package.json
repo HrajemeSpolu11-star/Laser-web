@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"test":"node --test scripts/tool-core.test.mjs","check":"python3 scripts/check_site.py"}}
