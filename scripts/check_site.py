@@ -47,7 +47,7 @@ for route, page in pages.items():
     require(len(ids) == len(set(ids)), f"{route}: duplicate ids")
     require(sum(t == "h1" for t, _ in tags) == 1, f"{route}: expected one h1")
     require(not any(t in {"iframe", "form", "object", "embed", "base"} or any(k == "style" or k.startswith("on") for k in a) for t, a in tags), f"{route}: prohibited markup")
-    require(all(a.get("type") == "module" and a.get("src") == "/assets/shell.js?v=3" for t, a in tags if t == "script"), f"{route}: unexpected script")
+    require(all(a.get("type") == "module" and a.get("src") == "/assets/shell.js?v=4" for t, a in tags if t == "script"), f"{route}: unexpected script")
     require(all("alt" in a for t, a in tags if t == "img"), f"{route}: missing image alt")
     require(sum(t == "caption" for t, _ in tags) == sum(t == "table" for t, _ in tags), f"{route}: missing table caption")
     for tag, attrs in tags:
@@ -72,6 +72,12 @@ for route, page in pages.items():
         require(any(t == "meta" and a.get("name") == "robots" and a.get("content") == "noindex" for t, a in tags), "404: missing noindex")
         continue
     require(sum(t == "nav" and a.get("id") == "site-nav" for t, a in tags) == 1, f"{route}: single sidebar")
+    require(sum(t == "nav" and a.get("class") == "top-navigation" for t, a in tags) == 1, f"{route}: top navigation")
+    require(any(t == "link" and a.get("href") == "/assets/brand.css?v=4" for t, a in tags), f"{route}: brand stylesheet")
+    if route in {"/", "/en/"}:
+        require(sum(t == "a" and a.get("class") == "entrance" for t, a in tags) == 6, f"{route}: six entry panels")
+        require(sum(t == "button" and a.get("class") == "gallery-tile" for t, a in tags) == 6, f"{route}: six gallery tiles")
+        require(any(t == "body" and a.get("class") == "home-page" for t, a in tags), f"{route}: homepage layout")
     require(sum(t == "button" and a.get("aria-controls") == "site-nav" for t, a in tags) == 1, f"{route}: mobile menu")
     require(not any("portal-links" in (a.get("class") or "").split() for _, a in tags), f"{route}: repeated link wall")
     english = route.startswith("/en/")
