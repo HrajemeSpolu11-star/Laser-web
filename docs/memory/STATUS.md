@@ -7,3 +7,5 @@ Další kroky: lokální Python kontrola, vizuální a klávesnicový test na de
 Portal candidate dated 2026-12-15: 40 public pages plus 404, local JS tools, 60 original SVGs. No real hardware connection, commerce or account data. Static verification and browser/live verification must be reported separately; see tests and release checklist.
 
 Latest design candidate: 40 routes share a compact header and grouped sidebar; mobile menu, atlas detail, comparison/settings sidebars and project previews. Original product and local tool functions retained. Image coverage is incomplete; see per-ID register. Actual browser and production checks must be reported separately.
+
+Atlas media revision: 27 actual WebP files committed with 31 cards mapped, 16 still missing. No external image toggle or hosts; local images load automatically. Source credits and resize/format conversion notices present. Production verification remains separate.

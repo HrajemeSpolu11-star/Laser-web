@@ -21,3 +21,5 @@ Catalogue source: laser 092bf37610c0272dcc9bbe8233f28406c45fc16e, packages/core/
 
 ## Material media evidence
 Separate `public/assets/material-media.js` records every material ID, group, risk status and source availability. Source references are not proof of material chemistry, coating, finish, compatibility or burn results. See asset register. Unverified pictures are not substituted by schematic textures.
+
+Material references are now served locally: 27 files, 31 of 47 cards, four explicitly identified broad-category examples. Current source evidence is material-media.js and MATERIAL-IMAGE-MAP.md. Reference images do not certify chemical or laser properties.

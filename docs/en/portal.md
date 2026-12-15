@@ -14,3 +14,5 @@ Actual photos/screenshots, board revisions, complete parser/geometry, joints, al
 
 ## Revision 2: navigation and imagery
 All 40 pages share grouped navigation. Atlas provides six categories, status filter, result count and details. Optional checkbox loads external previews without referrer; image provider may receive IP address. Details include source/license. Missing previews degrade to text. Project cards show actual generator defaults, not product photos. Lab, Relief and machine comparison have contextual panels. Computational core unchanged.
+
+Local image library: 27 WebP files, 31 of 47 material cards (four labelled broad-category examples). Images load automatically; previous external toggle removed.

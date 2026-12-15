@@ -4,3 +4,5 @@
 2026-12-15: initial bilingual tools/knowledge portal built on the source audit. Local static hosting retained; no desktop release or commercial activation.
 
 2026-12-15: second portal design revision after owner feedback. Replaced generic graphical cards and redundant navigation; retained functional content and static deployment model.
+
+2026-12-15: moved material reference imagery from optional external URLs to local versioned assets; 27 images, 31 mapped entries, no external requests for thumbnails.

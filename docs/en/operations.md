@@ -4,3 +4,5 @@ Existing configuration specifies laser-web, workers.dev, preview_urls false, ass
 Existing deployment configuration retained. Verify actual HTTP headers, MIME and module loads after publication.
 
 Verify production CSP and preview availability on explicit opt-in. No third-party image request without opt-in. Provider failure must degrade to text.
+
+Verify local /assets/material-photos/*.webp paths in production and no external image loading. 16 cards still lack evidenced imagery.

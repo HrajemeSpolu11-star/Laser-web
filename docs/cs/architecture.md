@@ -5,3 +5,5 @@ Web je statický: 14 HTML stránek, sdílený CSS, lokální obrázky a vlastní
 40 cest, čtyři ES moduly, CSP same-origin scripts / local blob images, bez serverového API. Podrobnosti viz portal.md. Dřívější statický stav bez JS je historický.
 
 Revize: statický obal je vložen v každém HTML; bez JS je navigace dostupná, se skriptem se na mobilu sbalí. Pátý ES modul material-media.js drží zdrojová data. CSP dovoluje volitelné externí obrázky pouze od ambientCG a Wikimedia. Vstupy a výpočty zůstávají lokální.
+
+Atlas znovu používá výhradně lokální obrázky; CSP img-src 'self' blob: a connect-src 'none'. Originální URL zůstávají pouze evidencí původu a odkazy na zdroje.

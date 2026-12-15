@@ -4,3 +4,5 @@ P1: ověřit kandidáta v prohlížečích, na mobilu a produkční hlavičky po
 Portál byl rozšířen; přesný rozsah, omezení a zbývající požadavky viz portal.md.
 
 Zbývá doplnit lokálně uložené fotografie všech 47 materiálů, skutečné produktové fotografie, kvalitní technické ilustrace a úplné vizuální testy. Čárové pseudoobrázky nejsou náhradou.
+
+Zbývá doplnit vhodné obrázky pro 16 položek atlasu a skutečné fotografie výpalků. 27 zdrojových snímků/textur je již lokálně uloženo.

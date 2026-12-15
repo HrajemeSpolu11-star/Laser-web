@@ -5,3 +5,5 @@ Do not enable payments, tracking, customer forms, downloads or publish unapprove
 Portal changes: locally generated downloads (SVG/PNG/JSON) are educational outputs, not desktop installer distribution or sales. No upload, registration, payments or submission. Theme preference stored locally. Operator and privacy review remain open.
 
 External image opt-in discloses provider contact and no referrer; provider may receive IP. Material asset licenses are recorded separately. No commercial terms or account activation.
+
+External material image exception retired; all images served by Paprsek. Attribution and source/licence links retained, WebP derivatives documented. Legal gate for commerce unchanged.

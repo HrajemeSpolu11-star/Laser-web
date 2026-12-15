@@ -1,19 +1,40 @@
-// Source references checked 2026-12-15. Image bytes not stored locally; no material certification.
+// Local, licensed reference assets. Not verified production samples.
 export const materialGroups={"wood":["Dřevo a desky","Wood & boards"],"paper":["Papír a karton","Paper & card"],"textile":["Textil a kůže","Textiles & leather"],"stone":["Kámen a keramika","Stone & ceramics"],"metal":["Kovy","Metals"],"plastic":["Plasty a pryž","Plastics & rubber"]};
 export const materialMedia={
   "wood": {
     "group": "wood",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Wood_picea_abies.jpg",
+    "image": "/assets/material-photos/spruce.webp",
+    "checked": true,
+    "provider": "Wikimedia Commons",
+    "author": "Achim Raschka",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Softwood example: spruce.",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wood_picea_abies.jpg/250px-Wood_picea_abies.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Příklad měkkého dřeva: smrk.",
+    "representativeOf": "spruce"
   },
   "hardwood": {
     "group": "wood",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://ambientcg.com/view?id=Wood049",
+    "provider": "ambientCG",
+    "license": "CC0 1.0",
+    "image": "/assets/material-photos/oak.webp",
+    "checked": true,
+    "note": "Hardwood example: oak.",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wood049.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Příklad tvrdého dřeva: dub.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "representativeOf": "oak"
   },
   "plywood": {
     "group": "wood",
@@ -21,9 +42,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Wood089",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": null,
+    "image": "/assets/material-photos/plywood.webp",
     "checked": false,
-    "note": "Plywood edge; adhesive not established"
+    "note": "Plywood edge; adhesive not established",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Wood089.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Hrana překližky; použité lepidlo není doloženo."
   },
   "bamboo": {
     "group": "wood",
@@ -31,9 +58,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Bamboo001B",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Bamboo001B.webp",
+    "image": "/assets/material-photos/bamboo.webp",
     "checked": false,
-    "note": "Bamboo wall surface reference"
+    "note": "Bamboo wall surface reference",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Bamboo001B.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Bambusový povrch.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "cork": {
     "group": "wood",
@@ -41,9 +74,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Cork001",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Cork001.webp",
+    "image": "/assets/material-photos/cork.webp",
     "checked": true,
-    "note": "Cork surface approximation"
+    "note": "Cork surface approximation",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Cork001.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Referenční povrch korku.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "paper": {
     "group": "paper",
@@ -51,9 +90,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Paper001",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Paper001.webp",
+    "image": "/assets/material-photos/paper.webp",
     "checked": true,
-    "note": "White paper; coating not established"
+    "note": "White paper; coating not established",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Paper001.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Bílý papír; povrchová úprava není doložena.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "cardboard": {
     "group": "paper",
@@ -61,9 +106,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Cardboard001",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Cardboard001.webp",
+    "image": "/assets/material-photos/cardboard.webp",
     "checked": false,
-    "note": "Torn cardboard surface; purity not established"
+    "note": "Torn cardboard surface; purity not established",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Cardboard001.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Karton; čistota materiálu není doložena.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "slate": {
     "group": "stone",
@@ -71,16 +122,21 @@ export const materialMedia={
     "source": "https://polyhaven.com/a/slab_tiles",
     "provider": "Poly Haven",
     "license": "CC0 1.0",
-    "image": null,
+    "image": "/assets/material-photos/slate.webp",
     "checked": false,
-    "note": "Slate tiles; not a burn sample"
+    "note": "Slate tiles; not a burn sample",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImage": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slab_tiles/slab_tiles_diff_1k.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Břidlicové dlaždice; ilustrační povrch."
   },
   "anodized": {
     "group": "metal",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "leather": {
     "group": "textile",
@@ -88,79 +144,96 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Leather002",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Leather002.webp",
+    "image": "/assets/material-photos/leather.webp",
     "checked": false,
-    "note": "Leather appearance only; natural origin and tanning not established"
+    "note": "Leather appearance only; natural origin and tanning not established",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Leather002.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Vzhled kůže; přírodní původ ani způsob činění nejsou doloženy.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "denim": {
     "group": "textile",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://ambientcg.com/view?id=Fabric080",
+    "image": "/assets/material-photos/denim.webp",
+    "checked": false,
+    "provider": "ambientCG",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Cotton textile reference (not denim); treatment not established",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Fabric080.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Příklad bavlněné tkaniny; impregnace není doložena."
   },
   "pmma": {
     "group": "plastic",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "mdf": {
     "group": "wood",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Mdf_platte.jpg",
+    "image": "/assets/material-photos/mdf.webp",
+    "checked": false,
+    "provider": "Wikimedia Commons",
+    "author": "Joern Allmers",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "note": "MDF board; binder and laser suitability not established",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mdf_platte.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "MDF deska; pojivo ani vhodnost pro laser nejsou doloženy."
   },
   "painted": {
     "group": "metal",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "ceramic": {
     "group": "stone",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "pvc": {
     "group": "plastic",
     "blocked": true,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "synthetic": {
     "group": "textile",
     "blocked": true,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "reflective": {
     "group": "metal",
     "blocked": true,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "clear": {
     "group": "plastic",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "basswood": {
     "group": "wood",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "birch": {
     "group": "wood",
@@ -168,9 +241,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Wood091A",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wood091A.webp",
+    "image": "/assets/material-photos/birch.webp",
     "checked": false,
-    "note": "Birch surface; treatment not established"
+    "note": "Birch surface; treatment not established",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wood091A.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Referenční březové dřevo; úprava povrchu není doložena.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "maple": {
     "group": "wood",
@@ -178,21 +257,32 @@ export const materialMedia={
     "source": "https://polyhaven.com/a/white_maple_veneer",
     "provider": "Poly Haven",
     "license": "CC0 1.0",
-    "image": null,
+    "image": "/assets/material-photos/maple.webp",
     "checked": false,
-    "note": "Maple veneer; finish not established"
+    "note": "Maple veneer; finish not established",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImage": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_maple_veneer/white_maple_veneer_diff_1k.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Javorová dýha; úprava povrchu není doložena."
   },
   "beech": {
     "group": "wood",
     "blocked": false,
     "source": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_Beukenhout.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Fagus_sylvatica_Beukenhout.jpg/640px-Fagus_sylvatica_Beukenhout.jpg",
+    "image": "/assets/material-photos/beech.webp",
     "checked": false,
     "provider": "Wikimedia Commons",
     "author": "Rasbak",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "note": "European beech wood photograph; finish not established"
+    "note": "European beech wood photograph; finish not established",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Fagus_sylvatica_Beukenhout.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Fotografie bukového dřeva."
   },
   "veneer": {
     "group": "wood",
@@ -200,44 +290,46 @@ export const materialMedia={
     "source": "https://polyhaven.com/a/walnut_veneer",
     "provider": "Poly Haven",
     "license": "CC0 1.0",
-    "image": null,
+    "image": "/assets/material-photos/walnut.webp",
     "checked": false,
-    "note": "Veneer reference; adhesive not established"
+    "note": "Veneer example: walnut.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImage": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/walnut_veneer/walnut_veneer_diff_1k.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Příklad dýhy: ořechová.",
+    "representativeOf": "walnut"
   },
   "veg-leather": {
     "group": "textile",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "cardstock": {
     "group": "paper",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "chrome-leather": {
     "group": "textile",
     "blocked": true,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "abs": {
     "group": "plastic",
     "blocked": true,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "treated-wood": {
     "group": "wood",
     "blocked": true,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "oak": {
     "group": "wood",
@@ -245,9 +337,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Wood049",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wood049.webp",
+    "image": "/assets/material-photos/oak.webp",
     "checked": true,
-    "note": "Oak grain; procedural reference"
+    "note": "Oak grain; procedural reference",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wood049.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Referenční dubová kresba.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "walnut": {
     "group": "wood",
@@ -255,9 +353,15 @@ export const materialMedia={
     "source": "https://polyhaven.com/a/walnut_veneer",
     "provider": "Poly Haven",
     "license": "CC0 1.0",
-    "image": null,
+    "image": "/assets/material-photos/walnut.webp",
     "checked": false,
-    "note": "Walnut veneer reference"
+    "note": "Walnut veneer reference",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImage": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/walnut_veneer/walnut_veneer_diff_1k.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Ořechová dýha."
   },
   "cherry": {
     "group": "wood",
@@ -265,9 +369,15 @@ export const materialMedia={
     "source": "https://polyhaven.com/a/cherry_veneer",
     "provider": "Poly Haven",
     "license": "CC0 1.0",
-    "image": null,
+    "image": "/assets/material-photos/cherry.webp",
     "checked": false,
-    "note": "Cherry veneer reference"
+    "note": "Cherry veneer reference",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImage": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cherry_veneer/cherry_veneer_diff_1k.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Třešňová dýha."
   },
   "pine": {
     "group": "wood",
@@ -275,35 +385,56 @@ export const materialMedia={
     "source": "https://polyhaven.com/a/coated_pine",
     "provider": "Poly Haven",
     "license": "CC0 1.0",
-    "image": null,
+    "image": "/assets/material-photos/pine.webp",
     "checked": false,
-    "note": "Coated pine reference; coating is not a laser suitability claim"
+    "note": "Coated pine reference; coating is not a laser suitability claim",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImage": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coated_pine/coated_pine_diff_1k.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Lakovaná borovice; pouze příklad dřeviny, nikoli doporučení k opracování."
   },
   "poplar": {
     "group": "wood",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "spruce": {
     "group": "wood",
     "blocked": false,
     "source": "https://commons.wikimedia.org/wiki/File:Wood_picea_abies.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wood_picea_abies.jpg/250px-Wood_picea_abies.jpg",
+    "image": "/assets/material-photos/spruce.webp",
     "checked": true,
     "provider": "Wikimedia Commons",
     "author": "Achim Raschka",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "note": "Norway spruce wood scan; finish not established"
+    "note": "Norway spruce wood scan; finish not established",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wood_picea_abies.jpg/250px-Wood_picea_abies.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Sken smrkového dřeva."
   },
   "fiberboard": {
     "group": "wood",
     "blocked": true,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Mdf_platte.jpg",
+    "image": "/assets/material-photos/mdf.webp",
+    "checked": false,
+    "provider": "Wikimedia Commons",
+    "author": "Joern Allmers",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "note": "Fibreboard example: MDF; composition and binder not established.",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mdf_platte.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Příklad dřevovláknité desky: MDF; složení a pojivo nejsou doloženy.",
+    "representativeOf": "mdf"
   },
   "felt": {
     "group": "textile",
@@ -311,9 +442,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Fabric034",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Fabric034.webp",
+    "image": "/assets/material-photos/felt.webp",
     "checked": true,
-    "note": "Felt; fibre composition not established"
+    "note": "Felt; fibre composition not established",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Fabric034.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Plsť; složení vláken není doloženo.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "linen": {
     "group": "textile",
@@ -321,30 +458,65 @@ export const materialMedia={
     "source": "https://polyhaven.com/a/rough_linen",
     "provider": "Poly Haven",
     "license": "CC0 1.0",
-    "image": null,
+    "image": "/assets/material-photos/linen.webp",
     "checked": false,
-    "note": "Linen weave; treatment not established"
+    "note": "Linen weave; treatment not established",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImage": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_diff_1k.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Tkaný len; úprava není doložena."
   },
   "stainless": {
     "group": "metal",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Sheet_metal.JPG",
+    "image": "/assets/material-photos/stainless.webp",
+    "checked": false,
+    "provider": "Wikimedia Commons",
+    "author": "Jmettlen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Stainless sheet; alloy grade not established",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sheet_metal.JPG",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Nerezový plech; jakost slitiny není doložena."
   },
   "brass": {
     "group": "metal",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Brass_photoetch_sheet.jpg",
+    "image": "/assets/material-photos/brass.webp",
+    "checked": false,
+    "provider": "Wikimedia Commons",
+    "author": "Treynaga",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "note": "Photoetched brass sheet reference",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Brass_photoetch_sheet.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Příklad fotoleptaného mosazného plechu."
   },
   "titanium": {
     "group": "metal",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://ambientcg.com/view?id=Metal059A",
+    "image": "/assets/material-photos/titanium.webp",
+    "checked": false,
+    "provider": "ambientCG",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Titanium surface reference; grade not established",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Metal059A.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Referenční titanový povrch; třída slitiny není doložena."
   },
   "granite": {
     "group": "stone",
@@ -352,9 +524,15 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Granite001A",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Granite001A.webp",
+    "image": "/assets/material-photos/granite.webp",
     "checked": true,
-    "note": "Granite countertop reference"
+    "note": "Granite countertop reference",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Granite001A.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Referenční žulový povrch.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "marble": {
     "group": "stone",
@@ -362,30 +540,55 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Marble014",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Marble014.webp",
+    "image": "/assets/material-photos/marble.webp",
     "checked": false,
-    "note": "Marble surface reference"
+    "note": "Marble surface reference",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Marble014.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Referenční mramor.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "tile": {
     "group": "stone",
     "blocked": false,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Glazed_tile.jpg",
+    "image": "/assets/material-photos/tile.webp",
+    "checked": false,
+    "provider": "Wikimedia Commons",
+    "author": "Gisling",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "note": "Glazed roof tile example; glaze composition not established",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Glazed_tile.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Příklad glazované střešní tašky; složení glazury není doloženo."
   },
   "pet": {
     "group": "plastic",
     "blocked": false,
     "source": null,
-    "image": null,
-    "checked": false
+    "image": null
   },
   "polycarbonate": {
     "group": "plastic",
     "blocked": true,
-    "source": null,
-    "image": null,
-    "checked": false
+    "source": "https://commons.wikimedia.org/wiki/File:Twinwall_Polycarbonate_Sheet.jpg",
+    "image": "/assets/material-photos/polycarbonate.webp",
+    "checked": false,
+    "provider": "Wikimedia Commons",
+    "author": "MaterialScience100",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "6mm twinwall polycarbonate; not a processing recommendation",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Twinwall_Polycarbonate_Sheet.jpg",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Komůrková polykarbonátová deska 6 mm; nikoli doporučení k opracování."
   },
   "rubber": {
     "group": "plastic",
@@ -393,8 +596,14 @@ export const materialMedia={
     "source": "https://ambientcg.com/view?id=Rubber001",
     "provider": "ambientCG",
     "license": "CC0 1.0",
-    "image": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Rubber001.webp",
+    "image": "/assets/material-photos/rubber.webp",
     "checked": true,
-    "note": "Rubber flooring; composition not established"
+    "note": "Rubber flooring; composition not established",
+    "originalImage": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Rubber001.webp",
+    "local": true,
+    "downloadedAt": "2026-12-15",
+    "modification": "Resized to max 560 px, re-encoded WebP",
+    "noteCs": "Pryžový povrch; složení není doloženo.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
 };

@@ -41,3 +41,6 @@ Opravný kandidát aktualizuje zdrojovou informaci na 0.10.24 a zachovává hist
 
 ## Visual redesign — 2026-12-15
 40 pages now use a shared responsive shell and compact intros, with an editorial home and specialized catalogue, project and image workspaces. Material atlas: 47 entries, six groups, filters and details. See docs/cs/design-system.md, docs/en/design-system.md and docs/internal/assets/MATERIAL-IMAGE-MAP.md for source and availability status. No account or payment activation.
+
+## Local atlas imagery — 2026-12-15
+27 WebP files now stored directly in Git and served as static assets; 31 of 47 material cards display images automatically, including four labelled category examples. 16 still lack an evidenced image. Source and licence register: docs/internal/assets/MATERIAL-IMAGE-MAP.md. No third-party image requests.

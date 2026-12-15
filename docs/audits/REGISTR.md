@@ -19,3 +19,5 @@ P0 kritická, P1 vysoká, P2 střední, P3 nízká. S = oprava ve zdroji; O = ot
 Portal expansion: WEB-13 local computation with bounded input and same-origin CSP; WEB-14 catalogue provenance; WEB-15 browser/HTTP and full geometry checks outstanding; WEB-16 commercial/public account gates retained.
 
 WEB-17: oversized headers and repeated navigation addressed by responsive shell. WEB-18: material images no longer generic fake swatches; partial source mapping and explicit external preview opt-in. WEB-19: full local asset collection and visual regression remain open.
+
+WEB-18 local asset follow-up: 27 actual WebP files, 31 covered cards, automatic display, local CSP restored. 16 outstanding; no claim of complete atlas photography.

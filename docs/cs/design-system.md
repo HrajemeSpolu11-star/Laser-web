@@ -6,3 +6,5 @@ Doplněno portal.css: tmavá/světlá paleta, responzivní karty, ovládací prv
 
 ## Revize rozhraní
 Světlý neutrální základ, zelený akcent, tmavý režim podle uložené volby. Na desktopu horní lišta + navigace 238 px + obsah, u katalogů a nástrojů pravý panel 235–290 px. Pod 900 px se navigace sbalí do hamburgeru, detail a parametry do jednoho sloupce. Pod 520 px jsou karty atlasu ve dvou sloupcích, pod 350 px v jednom. Žádné generické úvodní obrázky na podstránkách. Domovská stránka používá editorial a asymetrické karty; skutečné produktové fotografie stále chybí.
+
+Lokální referenční fotografie/textury: atlas automaticky načítá WebP ze stejného webu. Náhledy v kartě využívají výřez; detail zachovává poměr stran. Chybějící fotografie zůstávají označené textem. Původ, autor, licence a převod WebP jsou uvedeny.

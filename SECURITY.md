@@ -7,3 +7,5 @@ See [threat model](docs/internal/security/THREAT-MODEL.md), [incident response](
 Portal exception: script-src 'self', img-src 'self' blob:; connect-src 'none', form-action 'none', no device APIs. Local input bounds and textContent/DOM construction; untrusted SVG is parsed, never inserted into page. No telemetry or data transfer by tool code. File decode and browser testing still require verification.
 
 Design update: atlas images require explicit user opt-in. Only acg-media.struffelproductions.com and upload.wikimedia.org are added to img-src; referrer suppressed. connect-src remains none. Source links noopener noreferrer. No upload, external scripts or device access. Missing previews degrade to text.
+
+Atlas now serves local WebP only. Removed external image hosts from CSP; img-src 'self' blob: restored, connect-src none. Source/licence links are user-initiated. Prior external-image exception is superseded.

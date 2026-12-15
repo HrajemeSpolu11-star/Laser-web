@@ -14,3 +14,6 @@ Initial static product presentation.
 
 ## 2026-12-15 — responsive redesign
 Replaced oversized decorative header images and repeated link walls with a grouped sidebar and compact mobile header. Introduced light/dark editorial palette, bento home, atlas filters and details, project previews from actual generator geometry, compare/settings side panels. Material source coverage partial; external preview opt-in only.
+
+## 2026-12-15 — local material photos and textures
+Added 27 independently sourced WebP files, mapped to 31 atlas entries including four explicit category examples. Automatic image display, removed external-preview checkbox, local-only CSP, attribution and conversion notices, and updated privacy text. 16 entries remain without an evidenced image.

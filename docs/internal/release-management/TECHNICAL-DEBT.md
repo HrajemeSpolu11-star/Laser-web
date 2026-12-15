@@ -12,3 +12,5 @@
 Portal debt: real browser/live checks, desktop tracing parity, full G-code modal/geometry analysis, full SVG geometry analysis, joint generator, full QR versions/encoding, searchable full article content, real screenshots/burn photographs, physically verified board database, public accounts/commerce/community. No fake production claims.
 
 Material photo debt: download and verify all missing matching asset bytes, resize to WebP/AVIF, establish source/license and composition limitations, remove external image allowance once local assets are complete. No fabricated product photos. Full visual regression across real device sizes still required.
+
+Local atlas image debt reduced to 16 of 47 entries without suitable imagery. Actual production sample evidence remains outstanding. Do not substitute generic pictures for distinct plastics, treatments or tanning methods.

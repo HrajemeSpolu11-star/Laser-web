@@ -4,3 +4,5 @@ P1: verify candidate in browsers and mobile, and production headers after approv
 Portal expanded; see portal.md for exact scope, limitations and remaining requirements.
 
 Remaining: locally stored photos for all 47 materials, actual product photos, detailed technical illustration and complete visual tests. Generic line-art is not a substitute.
+
+Remaining: suitable imagery for 16 atlas entries and actual burn photos. 27 source photographs/textures stored locally.
