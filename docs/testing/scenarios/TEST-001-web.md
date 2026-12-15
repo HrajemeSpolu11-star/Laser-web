@@ -5,3 +5,5 @@
 4. Verify route pairs, title, canonical, hreflang, sitemap and 404 links; no scripts, external assets or console violations.
 5. On authorised deployment only: inspect actual HTTP status 200 for routes, 404 for nonexistent path, content type, CSP, cache and referrer headers, check robots/sitemap and HTTPS. Check Cloudflare preview/production configuration separately.
 6. Verify all product claims, copyright/asset rights, legal release gate and no installer link. Stop on mismatch. Record failures before approving deployment.
+
+Portal regression: 40 routes + 404; mobile and desktop; light/dark theme persistence; keyboard; SVG/PNG downloads; invalid inputs; 17 machines, 47 materials, QR scan; no external requests or device access. Browser run pending.

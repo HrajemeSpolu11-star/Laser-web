@@ -1,2 +1,4 @@
 # Roadmap
 P1: ověřit kandidáta v prohlížečích, na mobilu a produkční hlavičky po schváleném nasazení. P1: právní a vlastnická evidence, skutečný distribuční stav. P2: aktualizace obsahu podle doložených verzí aplikace, ověřené screenshoty a galerie po schválení. P3: zvážit jednoduché sdílení šablon, pokud ruční duplicita začne působit chyby. Komerční funkce, analytika, backend nebo veřejné stahování pouze po samostatném schválení.
+
+Portál byl rozšířen; přesný rozsah, omezení a zbývající požadavky viz portal.md.
